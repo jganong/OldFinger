@@ -124,12 +124,12 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keys as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keys to the right of the number pad.
 
-| Try it in a web browser | What happens |
+| Try it in Firefox on Linux | What happens |
 |---|---|
 | Tap `e`+`f`, then `k`. | F5 reloads the page. |
-| On Linux, in Firefox, tap `e`+`f`, then `p`. | F10 shows the menu bar. |
+| Tap `e`+`f`, then `p`. | F10 shows the menu bar. |
 | Tap `e`+`f`, then `[`. | F11 toggles full screen. |
-| On Linux, tap `e`+`f`, then `'`. | F12 toggles the developer tools. |
+| Tap `e`+`f`, then `'`. | F12 toggles the developer tools. |
 
 ### The mouse
 
