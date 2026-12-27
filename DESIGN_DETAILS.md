@@ -87,9 +87,13 @@ Exactly the Numbers & Symbols layer with Shift held. That rule has no exceptions
 
 - Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Mouse & Media: `e` up, `s` left, `d` down, `f` right.
 - Right hand, function keys where Numbers & Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
-- Enter on `;`, so Enter is on the same key as Space, one chord away.
+- Enter on `;`, so Enter is on the same key as Space, one chord away. See [Why Enter takes a chord](#why-enter-takes-a-chord).
 
 This follows the same "you already know it" pattern as Shifted Numbers & Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
+
+## Why Enter takes a chord
+
+Everywhere else, the most common keys get the easiest places. Enter is the one deliberate exception. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. An earlier version put Enter on `'`, and it was easy to hit Enter when an apostrophe was meant. Now Enter is on `;` in the Arrows & Function Keys layer, so it takes a chord first and is hard to hit by accident, and `'` types an apostrophe again. A keyboard's own Enter key still works where there is one. The Moonlander has no key where Enter usually is.
 
 ## Lights on the Moonlander
 

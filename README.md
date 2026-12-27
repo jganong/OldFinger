@@ -48,9 +48,7 @@ The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading abo
 | Tap `'`. | You get an apostrophe: `'`. It's a plain key, so Shift+`'` gives a quotation mark, `"`, as usual. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
-### Why Enter takes a chord
-
-Everywhere else, I made the most common keys the easiest to reach. Enter is the one exception, on purpose. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. When Enter was on `'`, I kept hitting it when I meant to type an apostrophe. Now Enter takes a chord first, so it's hard to hit by accident, and `'` types an apostrophe again. If you'd rather have Enter in one keystroke, the laptop's Enter key still works.
+Enter takes a chord on purpose: it often confirms something that's hard to undo, so it should be hard to hit by accident. See [Why Enter takes a chord](DESIGN_DETAILS.md#why-enter-takes-a-chord).
 
 ## Modifier keys
 
