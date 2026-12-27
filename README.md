@@ -4,7 +4,7 @@
 
 I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without using my thumbs unless I want to.
 
-I put **Space on the semicolon key**, where my right pinky rests, and **Caps Lock is Backspace**. **Enter is on the semicolon key as well**: tap `e` and `f` together, then the semicolon. The space bar and the Enter key still work.
+I put **Space on the semicolon key**, where my right pinky rests, and **Caps Lock is Backspace**. **Enter is on the semicolon key as well**: tap `e` and `f` together, then the semicolon. On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so Enter takes the chord there, and OldFinger makes its thumb keys a space bar.
 
 [Installation overview](#installation-overview) · [My gripes and solutions](#my-gripes-and-solutions)
 
