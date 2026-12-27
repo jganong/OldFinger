@@ -122,7 +122,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** I rarely use the function keys, and they're hard to reach when I do need them.
 
-**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keys as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keys to the right of the number pad.
+**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keys as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keys to the right of the number pad. OldFinger only sends the function key. What the key does is up to each app, so the results below may differ in other apps.
 
 | Try it in Firefox on Linux | What happens |
 |---|---|
