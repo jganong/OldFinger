@@ -46,7 +46,6 @@ The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading abo
 | Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
 | Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
 | Tap `'`. | You get an apostrophe: `'`. It's a plain key, so Shift+`'` gives a quotation mark, `"`, as usual. |
-| While music is playing, tap `c`+`v`, then `j`. | The next track plays, from the Mouse & Media layer. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
 ### Why Enter takes a chord
@@ -170,6 +169,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 | Tap `c`+`v`, then `o`. | Volume up |
 | Tap `c`+`v`, then `.`. | Volume down |
 | Tap `c`+`v`, then `k`. | Play or pause |
+| While music is playing, tap `c`+`v`, then `j`. | Next track |
 | Tap `c`+`v`, then `l`. | Mute or unmute |
 | On Linux, tap `c`+`v`, then `;`. | Brightness up |
 | On Linux, tap `c`+`v`, then `'`. | Brightness down |
