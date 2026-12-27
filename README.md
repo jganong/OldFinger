@@ -122,7 +122,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** I rarely use the function keys, and they're hard to reach when I do need them.
 
-**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keys as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is, F11 is on `[` (on the Moonlander, the key right of `p`), and F12 is on `'`.
+**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keys as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 is on `[` (on the Moonlander, the key right of `p`), and F12 is on `'`.
 
 | Try it in a web browser | What happens |
 |---|---|
