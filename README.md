@@ -51,7 +51,7 @@ The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading abo
 | Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`, from the Numbers & Symbols layer. |
 | Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
 | Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
-| Tap `e`+`r`, then `'`. | You get a quotation mark: `"`, from the Shifted Numbers & Symbols layer. |
+| Tap `'`. | You get an apostrophe: `'`. It's a plain key, so Shift+`'` gives a quotation mark, `"`, as usual. |
 | While music is playing, tap `c`+`v`, then `j`. | The next track plays, from the Mouse & Media layer. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
