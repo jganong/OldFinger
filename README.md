@@ -27,13 +27,11 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 **Solution:** I put Space and Enter on the semicolon key, where my right pinky rests.
 
-Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, so my pinky doesn't do all the work.
+Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or the thumb keys on the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too, but the Moonlander has none in the usual place, so there you always type Enter with the semicolon key.
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a chord with plus signs: `d`+`f` turns on the Numbers & Symbols **layer**, where the semicolon key types a real semicolon instead of Space.
 
 The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
-
-On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always tap `e`+`f`, then `;`. OldFinger makes the Moonlander's thumb keys a space bar.
 
 Enter takes a chord on purpose: it often confirms something that's hard to undo, so it should be hard to hit by accident. See [Why Enter takes a chord](DESIGN_DETAILS.md#why-enter-takes-a-chord).
 
