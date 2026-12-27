@@ -4,8 +4,6 @@
 
 I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without using my thumbs unless I want to.
 
-I put **Space on the semicolon key**, where my right pinky rests. **Enter is on the semicolon key as well**: tap `e` and `f` together, then the semicolon. **Caps Lock is Backspace**.
-
 ## Cheat sheet
 
 [![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=oldfinger3)](https://jganong.github.io/OldFinger/cheatsheet.html)
@@ -27,7 +25,7 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 **Gripe:** Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace.
 
-**Solution:** I put all three under or right next to where my pinkies already rest, so there are no long pinky stretches.
+**Solution:** I put all three under or right next to where my pinkies already rest, so there are no long pinky stretches. **Caps Lock is Backspace**, and Space and Enter are on `;` (see [The semicolon key](#the-semicolon-key)).
 
 On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always tap `e` and `f` together, then `;`. OldFinger makes the Moonlander's thumb keys a space bar.
 
@@ -45,10 +43,19 @@ The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading abo
 |---|---|
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
 | Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`, from the Numbers & Symbols layer. |
-| Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
-| Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
 | Tap `'`. | You get an apostrophe: `'`. It's a plain key, so Shift+`'` gives a quotation mark, `"`, as usual. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
+
+## The semicolon key
+
+**Space is on the semicolon key**, where my right pinky rests. With a layer chord first, the same key types three more things.
+
+| Try it in a text editor | What happens |
+|---|---|
+| Tap `;`. | You get a space. |
+| Tap `d`+`f`, then `;`. | You get a semicolon: `;`, from the Numbers & Symbols layer. |
+| Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
+| Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
 
 Enter takes a chord on purpose: it often confirms something that's hard to undo, so it should be hard to hit by accident. See [Why Enter takes a chord](DESIGN_DETAILS.md#why-enter-takes-a-chord).
 
