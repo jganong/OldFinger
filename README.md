@@ -31,8 +31,6 @@ Moving Space may be the hardest change to get used to. Space is about one keystr
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a chord with plus signs: `d`+`f` turns on the Numbers & Symbols **layer**, where the semicolon key types a real semicolon instead of Space.
 
-All layers and modifiers have a chord for each hand, so when you type several chords in a row, you can alternate hands. For example, `e`+`f` and `j`+`i` both turn on the Arrows & Function Keys layer.
-
 The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
 On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always tap `e`+`f`, then `;`. OldFinger makes the Moonlander's thumb keys a space bar.
