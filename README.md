@@ -82,7 +82,6 @@ Everywhere else, I made the most common keys the easiest to reach. Enter is the 
 
 **Solution:** I made the modifier chords, the physical modifier keys and the layer chords sticky. A **sticky** key stays on after you let go of it, until you press the next key.
 
-- **Tap** a chord and let go. It stays active for the next keystroke.
 - **Hold** a chord to use it for several keystrokes. Release it when you're done.
 - If you tap a sticky key by mistake, tap **Clear Pending** to cancel it. Clear Pending is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
 
