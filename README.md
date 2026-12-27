@@ -39,7 +39,7 @@ Moving Space may be the hardest change to get used to. Space is about one keystr
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
-A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again. All layers and modifiers have a chord for each hand. For example, `e`+`f` and `j`+`i` both turn on the Arrows & Function Keys layer. The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
+A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again. All layers and modifiers have a chord for each hand, so when you type several chords in a row, you can alternate hands. For example, `e`+`f` and `j`+`i` both turn on the Arrows & Function Keys layer. The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
 | Try it | What happens |
 |---|---|
@@ -60,11 +60,13 @@ Everywhere else, I made the most common keys the easiest to reach. Enter is the 
 
 **Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
 
-**Solution:** I made one-handed chords for all four modifiers, including Shift. Each chord has a mirror image for the other hand. The Modifier Chords section of the [cheat sheet](#cheat-sheet) shows them all.
+**Solution:** I made one-handed chords for all four modifiers, including Shift. The Modifier Chords section of the [cheat sheet](#cheat-sheet) shows them all.
 
 | Try it | What happens |
 |---|---|
 | Tap `j`+`l` with your right hand, let go, then tap `a` with your left. | Shift gives you a capital `A`. |
+| Tap `s`+`f` with your left hand, let go, then tap `j` with your right. | Shift gives you a capital `J`. `s`+`f` is the mirror image of `j`+`l`. |
+| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. The hands alternate: left, right, left. |
 | Tap `j`+`l`, then `/`. | Shift gives you a question mark: `?`. |
 | On Linux, in most apps, tap `k`+`l`, then `a`. | Ctrl+A selects everything. |
 | On Linux, in a web browser, tap `a`+`s`+`d`, then `j`+`i`, then `s`. | Alt+Left goes back a page. `s` is Left on the Arrows & Function Keys layer. |
