@@ -37,8 +37,6 @@ All layers and modifiers have a chord for each hand, so when you type several ch
 
 The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
-A plain tap of `;` types Space. With a layer chord first, the same key types a semicolon, a colon or Enter.
-
 On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always tap `e`+`f`, then `;`. OldFinger makes the Moonlander's thumb keys a space bar.
 
 | Try it in a text editor | What happens |
