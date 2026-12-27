@@ -35,7 +35,7 @@ Once you've installed OldFinger, open a text editor to try the examples. They us
 
 **Solution:** I put all three on the home row. On the Moonlander, Backspace is the key to the left of `a`.
 
-Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work. Enter shares the `;` key with Space, on the Arrows & Function Keys layer explained below, so `'` still types an apostrophe.
+Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work.
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
