@@ -160,7 +160,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 
 **Gripe:** Media keys move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
-**Solution:** I put my media keys on the Mouse & Media layer, under my right hand, mostly on the home row. I've tested these controls on Linux. Brightness control is specific to Linux, and I haven't checked the volume keys on macOS.
+**Solution:** I put my media keys on the Mouse & Media layer, under my right hand, mostly on the home row. I've tested them on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
 
 | Try it | What the keyboard sends |
 |---|---|
