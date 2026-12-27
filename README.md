@@ -176,7 +176,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 
 ## Copy and paste
 
-**Gripe:** Reaching for Ctrl is uncomfortable, especially when I need Shift too.
+**Gripe:** Copying and pasting in a terminal needs Ctrl and Shift together, which is two awkward reaches.
 
 **Solution:** Because the modifier chords are sticky, I never have to hold Ctrl down. I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn, and both stay on for the next key.
 
