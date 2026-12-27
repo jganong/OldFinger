@@ -39,7 +39,11 @@ Moving Space may be the hardest change to get used to. Space is about one keystr
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
-A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again. All layers and modifiers have a chord for each hand, so when you type several chords in a row, you can alternate hands. For example, `e`+`f` and `j`+`i` both turn on the Arrows & Function Keys layer. The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
+A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again.
+
+All layers and modifiers have a chord for each hand, so when you type several chords in a row, you can alternate hands. For example, `e`+`f` and `j`+`i` both turn on the Arrows & Function Keys layer.
+
+The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
 | Try it | What happens |
 |---|---|
