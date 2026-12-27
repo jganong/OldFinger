@@ -10,7 +10,7 @@ I put **Space on the semicolon key**, where my right pinky rests, and **Caps Loc
 
 ## Cheat sheet
 
-[![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=oldfinger2)](https://jganong.github.io/OldFinger/cheatsheet.html)
+[![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=oldfinger3)](https://jganong.github.io/OldFinger/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/OldFinger/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
