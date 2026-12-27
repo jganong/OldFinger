@@ -4,7 +4,7 @@ OldFinger runs on [kanata](https://github.com/jtroo/kanata), a free keyboard rem
 
 OldFinger is made for Linux and tested there (on NixOS). On macOS the typing, chords, layers and Clear Pending work; the screen brightness keys don't, and the media and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander, but it hasn't been tested.
 
-**ZSA Moonlander owners:** you don't need any of this. Open the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0), add it to your account, and flash it as usual.
+**ZSA Moonlander owners:** you don't need any of this. Open the [Oryx layout](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0), add it to your account, and flash it as usual.
 
 ## Before you start
 

@@ -19,7 +19,7 @@
 ;; Hold the chord to keep it on. The ` key (above Tab) is Clear Pending.
 ;;
 ;; The same layout for the ZSA Moonlander (built into its firmware):
-;;   https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0
+;;   https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0
 ;; ============================================================
 
 (defcfg
@@ -28,7 +28,7 @@
 
   ;; ZSA Moonlander users: this same layout is built into the Moonlander's
   ;; own firmware, configured in ZSA Oryx:
-  ;;   https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0
+  ;;   https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0
   ;; The Moonlander is excluded here so kanata doesn't remap its keys a
   ;; second time. This works on Linux and macOS only: the standard Windows
   ;; kanata remaps every keyboard, so stop it while using the Moonlander.
