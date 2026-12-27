@@ -49,6 +49,11 @@ Mouse & Media is the two keys under `d` and `f`. On columnar keyboards like the 
 
 Because every layer and modifier has a chord for each hand, a sequence of chords can alternate hands. For example, Ctrl+Shift+Left, which selects the word to the left of the cursor on Linux, can be typed with the hands taking turns: a right-hand chord, `k`+`l`, for Ctrl; a left-hand chord, `s`+`f`, for Shift; a right-hand chord, `j`+`i`, for Arrows & Function Keys; then `s` with the left hand for Left.
 
+| Try it | What happens |
+|---|---|
+| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. The hands alternate: left, right, left. |
+| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left, right, left. |
+
 ## Sticky keys, not toggles
 
 Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key. The cost is that the stack lasts for one key, so repeating Shift+Alt+key means chording the whole sequence again.

@@ -62,7 +62,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 |---|---|
 | Tap `j`+`l` with your right hand, let go, then tap `a` with your left. | Shift gives you a capital `A`. |
 | Tap `s`+`f` with your left hand, let go, then tap `j` with your right. | Shift gives you a capital `J`. `s`+`f` is the mirror image of `j`+`l`. |
-| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. The hands alternate: left, right, left. |
+| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. |
 | Tap `j`+`l`, then `/`. | Shift gives you a question mark: `?`. |
 | On Linux, in most apps, tap `k`+`l`, then `a`. | Ctrl+A selects everything. |
 | On Linux, in a web browser, tap `a`+`s`+`d`, then `j`+`i`, then `s`. | Alt+Left goes back a page. |
@@ -188,7 +188,7 @@ Select a word and try the copy sequence. Then put the cursor where you want the 
 |---|---|
 | On Linux, in a web browser or most other apps (not a terminal), tap `k`+`l`, then `c`. | Ctrl+C copies. |
 | On Linux, in a web browser or most other apps (not a terminal), tap `k`+`l`, then `v`. | Ctrl+V pastes. |
-| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left, right, left. |
+| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. |
 | On Linux, in most terminal apps, tap `s`+`d`, then `j`+`l`, then `v`. | Ctrl+Shift+V pastes. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `c`. | Command+C copies. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `v`. | Command+V pastes. |
