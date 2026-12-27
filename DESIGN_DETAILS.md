@@ -32,7 +32,7 @@ Everything not listed types what is printed on it.
 
 ## Chords
 
-Each chord uses two or three keys of one hand (Shift skips the key in between), and every chord exists for both hands, mirrored. Chords are order-independent: the keys just have to go down within about 50 ms of each other.
+Each chord uses two or three keys of one hand (Shift skips the key in between). Chords are order-independent: the keys just have to go down within about 50 ms of each other.
 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
