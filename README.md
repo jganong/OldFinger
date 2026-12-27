@@ -35,14 +35,14 @@ The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading abo
 
 On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always tap `e`+`f`, then `;`. OldFinger makes the Moonlander's thumb keys a space bar.
 
+Enter takes a chord on purpose: it often confirms something that's hard to undo, so it should be hard to hit by accident. See [Why Enter takes a chord](DESIGN_DETAILS.md#why-enter-takes-a-chord).
+
 | Try it in a text editor | What happens |
 |---|---|
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
 | Tap `d`+`f`, then `;`. | You get a semicolon: `;`, from the Numbers & Symbols layer. |
 | Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
 | Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
-
-Enter takes a chord on purpose: it often confirms something that's hard to undo, so it should be hard to hit by accident. See [Why Enter takes a chord](DESIGN_DETAILS.md#why-enter-takes-a-chord).
 
 ## Backspace
 
