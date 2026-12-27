@@ -27,7 +27,7 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 **Solution:** I put Space and Enter on the semicolon key, where my right pinky rests.
 
-Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work.
+Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, so my pinky doesn't do all the work.
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a chord with plus signs: `d`+`f` turns on the Numbers & Symbols **layer**, where the semicolon key types a real semicolon instead of Space.
 
