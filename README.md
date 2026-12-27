@@ -27,7 +27,7 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 **Gripe:** Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace.
 
-**Solution:** I put all three on the home row. On the Moonlander, Backspace is the key to the left of `a`.
+**Solution:** I put all three under or right next to where my pinkies already rest, so there are no pinky stretches.
 
 Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work.
 
