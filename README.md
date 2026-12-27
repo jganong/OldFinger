@@ -191,7 +191,7 @@ Select a word and try the copy sequence. Then put the cursor where you want the 
 |---|---|
 | On Linux, in a web browser or most other apps (not a terminal), tap `k`+`l`, then `c`. | Ctrl+C copies. |
 | On Linux, in a web browser or most other apps (not a terminal), tap `k`+`l`, then `v`. | Ctrl+V pastes. |
-| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. |
+| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left, right, left. |
 | On Linux, in most terminal apps, tap `s`+`d`, then `j`+`l`, then `v`. | Ctrl+Shift+V pastes. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `c`. | Command+C copies. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `v`. | Command+V pastes. |
