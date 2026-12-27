@@ -150,7 +150,8 @@ _     _     _     _     _     _
 ;; Arrows & Function Keys: an upside-down T on e s d f, the same keys and directions as
 ;; the mouse keys on Mouse & Media. Right hand: function keys where the Numbers & Symbols
 ;; layer has its digits (F1 on 1's key ... F10 on 0's key), plus F11 on [
-;; and F12 on '. Hold the chord with one hand, use the keys with the other.
+;; and F12 on '. Enter is on ;, so e+f then ; (or j+i then ;) is Enter.
+;; Hold the chord with one hand, use the keys with the other.
 (deflayer arrows
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
 _        _         _        up       _        _        _         f7       f8       f9       f10      f11       _        _
