@@ -6,8 +6,6 @@ I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without usi
 
 I put **Space on the semicolon key**, where my right pinky rests. **Enter is on the semicolon key as well**: tap `e` and `f` together, then the semicolon. On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always type Enter that way. OldFinger makes its thumb keys a space bar. **Caps Lock is Backspace**.
 
-[Installation overview](#installation-overview) · [My gripes and solutions](#my-gripes-and-solutions)
-
 ## Cheat sheet
 
 [![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=oldfinger3)](https://jganong.github.io/OldFinger/cheatsheet.html)
@@ -25,11 +23,7 @@ I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I 
 
 I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some keys on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
-## My gripes and solutions
-
-Once you've installed OldFinger, open a text editor to try the examples. They use the key labels on a standard US keyboard.
-
-### Space, Enter and Backspace
+## Space, Enter and Backspace
 
 **Gripe:** Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace.
 
@@ -45,7 +39,7 @@ All layers and modifiers have a chord for each hand, so when you type several ch
 
 The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
-| Try it | What happens |
+| Try it in a text editor | What happens |
 |---|---|
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
 | Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`, from the Numbers & Symbols layer. |
@@ -55,11 +49,11 @@ The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading abo
 | While music is playing, tap `c`+`v`, then `j`. | The next track plays, from the Mouse & Media layer. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
-#### Why Enter takes a chord
+### Why Enter takes a chord
 
 Everywhere else, I made the most common keys the easiest to reach. Enter is the one exception, on purpose. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. When Enter was on `'`, I kept hitting it when I meant to type an apostrophe. Now Enter takes a chord first, so it's hard to hit by accident, and `'` types an apostrophe again. If you'd rather have Enter in one keystroke, the laptop's Enter key still works.
 
-### Modifier keys
+## Modifier keys
 
 **Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
 
@@ -75,7 +69,7 @@ Everywhere else, I made the most common keys the easiest to reach. Enter is the 
 | On Linux, in a web browser, tap `a`+`s`+`d`, then `j`+`i`, then `s`. | Alt+Left goes back a page. |
 | Tap `j`+`k`+`l`, then Tab. | Meta+Tab usually switches to another app or window. On a Mac, that's Command+Tab. |
 
-### Holding keys down
+## Holding keys down
 
 **Gripe:** My pinky gets tired holding Shift.
 
@@ -98,7 +92,7 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers & Symbols layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear Pending, then `j`. | Clear Pending cancels Ctrl, so you get a plain `j`. |
 
-### Numbers & Symbols
+## Numbers & Symbols
 
 **Gripe:** Even after 50 years of typing, I still can't reliably hit the keys on the number row.
 
@@ -112,7 +106,7 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 
 The Shifted Numbers & Symbols layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
 
-| Try it | What happens |
+| Try it in a text editor | What happens |
 |---|---|
 | Tap `d`+`f`, then `j`. | You get `4`. |
 | Hold `d`+`f` and tap `m`, `,` and `.` in order, then let go of `d`+`f`. | You get `123`, and the keys go back to typing letters. |
@@ -120,7 +114,7 @@ The Shifted Numbers & Symbols layer gives you the shifted versions of the digits
 
 The number row still works. When I'm holding my phone in my left hand, I can type a long phone number with just my right hand.
 
-### Function keys
+## Function keys
 
 **Gripe:** I rarely use the function keys, and they're hard to reach when I do need them.
 
@@ -133,13 +127,13 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 | Tap `e`+`f`, then `[`. | F11 toggles full screen. |
 | Tap `e`+`f`, then `'`. | F12 toggles the developer tools. |
 
-### The mouse
+## The mouse
 
 **Gripe:** Reaching for the mouse strains my elbow.
 
 **Solution:** I use the Mouse & Media layer to move the pointer and click.
 
-| Try it | What happens |
+| Try it anywhere | What happens |
 |---|---|
 | Hold `m`+`,`, then hold `e`. | The pointer moves up. The longer you hold `e`, the faster it goes. |
 | Hold `m`+`,`, then hold `s`. | The pointer moves left. |
@@ -149,7 +143,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 | Tap `m`+`,`, then `c`. | Middle click. |
 | Tap `m`+`,`, then `v`. | Right click. |
 
-### Arrow keys
+## Arrow keys
 
 **Gripe:** Reaching for the arrow keys takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
@@ -157,7 +151,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer. See the [cheat sheet](#cheat-sheet).
 
-| Try it | What happens |
+| Try it in a text editor | What happens |
 |---|---|
 | Tap `j`+`i`, then `s`. | The cursor moves left one character. |
 | Tap `j`+`i`, then `d`. | The cursor moves down one line. |
@@ -165,7 +159,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 | Tap `j`+`i`, then `f`. | The cursor moves right one character. |
 | Hold `j`+`i` and tap `s` three times. | The cursor moves left three characters. |
 
-### Media keys
+## Media keys
 
 **Gripe:** Media keys move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
@@ -182,7 +176,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 | On Linux, tap `c`+`v`, then `p`. | Print Screen |
 | On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Shifted Numbers & Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
-### Copy and paste
+## Copy and paste
 
 **Gripe:** Reaching for Ctrl is uncomfortable, especially when I need Shift too.
 
