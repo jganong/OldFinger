@@ -51,8 +51,8 @@ Because every layer and modifier has a chord for each hand, a sequence of chords
 
 | Try it | What happens |
 |---|---|
-| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. The hands alternate: left, right, left. |
-| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left, right, left. |
+| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
+| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
 
 ## Sticky keys, not toggles
 
