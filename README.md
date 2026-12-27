@@ -66,10 +66,10 @@ Everywhere else, I made the most common keys the easiest to reach. Enter is the 
 |---|---|
 | Tap `j`+`l` with your right hand, let go, then tap `a` with your left. | Shift gives you a capital `A`. |
 | Tap `s`+`f` with your left hand, let go, then tap `j` with your right. | Shift gives you a capital `J`. `s`+`f` is the mirror image of `j`+`l`. |
-| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. The hands alternate: left, right, left. |
+| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. The hands alternate: left, right, left. |
 | Tap `j`+`l`, then `/`. | Shift gives you a question mark: `?`. |
 | On Linux, in most apps, tap `k`+`l`, then `a`. | Ctrl+A selects everything. |
-| On Linux, in a web browser, tap `a`+`s`+`d`, then `j`+`i`, then `s`. | Alt+Left goes back a page. `s` is Left on the Arrows & Function Keys layer. |
+| On Linux, in a web browser, tap `a`+`s`+`d`, then `j`+`i`, then `s`. | Alt+Left goes back a page. |
 | Tap `j`+`k`+`l`, then Tab. | Meta+Tab usually switches to another app or window. On a Mac, that's Command+Tab. |
 
 ### Holding keys down
