@@ -45,7 +45,6 @@ On a laptop, the space bar and the Enter key still work. The Moonlander has no k
 | Tap `d`+`f`, then `;`. | You get a semicolon: `;`, from the Numbers & Symbols layer. |
 | Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
 | Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
-| Tap `'`. | You get an apostrophe: `'`. It's a plain key, so Shift+`'` gives a quotation mark, `"`, as usual. |
 
 Enter takes a chord on purpose: it often confirms something that's hard to undo, so it should be hard to hit by accident. See [Why Enter takes a chord](DESIGN_DETAILS.md#why-enter-takes-a-chord).
 
