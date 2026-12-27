@@ -127,8 +127,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 | Try it in a web browser | What happens |
 |---|---|
 | Tap `e`+`f`, then `k`. | F5 reloads the page. |
-| Tap `e`+`f`, then `[`. | F11 enters full screen. |
-| Tap `e`+`f`, then `[` again. | F11 leaves full screen. |
+| Tap `e`+`f`, then `[`. | F11 toggles full screen. |
 
 ### The mouse
 
