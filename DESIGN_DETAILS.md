@@ -47,7 +47,7 @@ Each chord uses two or three keys of one hand (Shift skips the key in between), 
 
 Mouse & Media is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
 
-Because every layer and modifier has a chord for each hand, a sequence of chords can alternate hands. For example, Ctrl+Shift+Left, which selects the word to the left of the cursor on Linux, can be typed with the hands taking turns: a right-hand chord, `k`+`l`, for Ctrl; a left-hand chord, `s`+`f`, for Shift; a right-hand chord, `j`+`i`, for Arrows & Function Keys; then `s` with the left hand for Left.
+Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which the layout's author finds more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand. For example, Ctrl+Shift+Left, which selects the word to the left of the cursor on Linux, can be typed with the hands taking turns: a right-hand chord, `k`+`l`, for Ctrl; a left-hand chord, `s`+`f`, for Shift; a right-hand chord, `j`+`i`, for Arrows & Function Keys; then `s` with the left hand for Left. It can also be typed with the left hand alone: `s`+`d` for Ctrl, `s`+`f` for Shift, `e`+`f` for Arrows & Function Keys, then `s`.
 
 | Try it | What happens |
 |---|---|
