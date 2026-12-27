@@ -129,7 +129,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 | Tap `e`+`f`, then `k`. | F5 reloads the page. |
 | On Linux, in Firefox, tap `e`+`f`, then `p`. | F10 shows the menu bar. |
 | Tap `e`+`f`, then `[`. | F11 toggles full screen. |
-| On Linux, tap `e`+`f`, then `'`. | F12 opens the developer tools. |
+| On Linux, tap `e`+`f`, then `'`. | F12 toggles the developer tools. |
 
 ### The mouse
 
