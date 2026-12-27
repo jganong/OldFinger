@@ -95,7 +95,7 @@ This follows the same "you already know it" pattern as Shifted Numbers & Symbols
 
 ## Why Enter takes a chord
 
-Everywhere else, the most common keys get the easiest places. Enter is the one deliberate exception. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. An earlier version put Enter on `'`, and it was easy to hit Enter when an apostrophe was meant. Now Enter is on `;` in the Arrows & Function Keys layer, so it takes a chord first and is hard to hit by accident, and `'` types an apostrophe again. A keyboard's own Enter key still works where there is one. The Moonlander has no key where Enter usually is.
+Everywhere else, the most common keys get the easiest places. Enter is the one deliberate exception. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. An earlier version put Enter on `'`, and it was easy to hit Enter when an apostrophe was meant. Now Enter is on `;` in the Arrows & Function Keys layer, so it takes a chord first and is hard to hit by accident, and `'` types an apostrophe again. A keyboard's own Enter key still works where there is one. The Moonlander has no key where Enter usually is, so on the Moonlander Enter is always `e`+`f`, then `;`.
 
 ## Lights on the Moonlander
 
