@@ -21,13 +21,11 @@ I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I 
 
 I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some keys on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
-## Space, Enter and Backspace
+## The semicolon key
 
-**Gripe:** Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace.
+**Gripe:** Hitting Space with my thumb hurts, and so does the long pinky reach to Enter.
 
-**Solution:** I put all three under or right next to where my pinkies already rest, so there are no long pinky stretches. **Caps Lock is Backspace**, and Space and Enter are on `;` (see [The semicolon key](#the-semicolon-key)).
-
-On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always tap `e` and `f` together, then `;`. OldFinger makes the Moonlander's thumb keys a space bar.
+**Solution:** I put Space and Enter on the semicolon key, where my right pinky rests.
 
 Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work.
 
@@ -39,25 +37,29 @@ All layers and modifiers have a chord for each hand, so when you type several ch
 
 The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
+A plain tap of `;` types Space. With a layer chord first, the same key types a semicolon, a colon or Enter.
+
+On a laptop, the space bar and the Enter key still work. The Moonlander has no key where Enter usually is, so there you always tap `e`+`f`, then `;`. OldFinger makes the Moonlander's thumb keys a space bar.
+
 | Try it in a text editor | What happens |
 |---|---|
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
-| Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`, from the Numbers & Symbols layer. |
-| Tap `'`. | You get an apostrophe: `'`. It's a plain key, so Shift+`'` gives a quotation mark, `"`, as usual. |
-| Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
-
-## The semicolon key
-
-**Space is on the semicolon key**, where my right pinky rests. With a layer chord first, the same key types three more things.
-
-| Try it in a text editor | What happens |
-|---|---|
-| Tap `;`. | You get a space. |
 | Tap `d`+`f`, then `;`. | You get a semicolon: `;`, from the Numbers & Symbols layer. |
 | Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
 | Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
+| Tap `'`. | You get an apostrophe: `'`. It's a plain key, so Shift+`'` gives a quotation mark, `"`, as usual. |
 
 Enter takes a chord on purpose: it often confirms something that's hard to undo, so it should be hard to hit by accident. See [Why Enter takes a chord](DESIGN_DETAILS.md#why-enter-takes-a-chord).
+
+## Backspace
+
+**Gripe:** The long pinky reach to Backspace hurts.
+
+**Solution:** **Caps Lock is Backspace**, right next to where my left pinky rests.
+
+| Try it in a text editor | What happens |
+|---|---|
+| Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
 ## Modifier keys
 
