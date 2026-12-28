@@ -15,7 +15,7 @@ I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without usi
 There are two versions of OldFinger. Which one you use depends on your keyboard:
 
 - **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [OldFinger layout in Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer.
-- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
+- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keyboard. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
 
 I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: use the Moonlander when you have it with you, and kanata on every other keyboard. With kanata, I can be productive with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
 
@@ -77,7 +77,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 **Solution:** I made the modifier chords, the modifier keycaps and the layer chords sticky. A [**sticky**](DESIGN_DETAILS.md#glossary) key stays on after you let go of it, until you press the next key.
 
 - **Hold** a chord to use it for several keystrokes. Release it when you're done.
-- If you tap a sticky key by mistake, tap [**Clear Pending**](DESIGN_DETAILS.md#glossary) to cancel it. Clear Pending is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
+- If you tap a sticky key by mistake, tap [**Clear Pending**](DESIGN_DETAILS.md#glossary) to cancel it. Clear Pending is the backtick keycap (`` ` ``) above Tab on a US keyboard. It types nothing.
 
 With kanata, you have about a second after releasing a sticky key to press the next key. You can [give yourself more time](DESIGN_DETAILS.md#timing).
 
@@ -112,7 +112,7 @@ The Shifted Numbers & Symbols layer gives you the shifted versions of the digits
 | Try it in a text editor | What happens |
 |---|---|
 | Tap `d`+`f`, then `j`. | You get `4`. |
-| Hold `d`+`f` and tap `m`, `,` and `.` in order, then let go of `d`+`f`. | You get `123`, and the keys go back to typing letters. |
+| Hold `d`+`f` and tap `m`, `,` and `.` in order, then let go of `d`+`f`. | You get `123`, and the keycaps go back to typing letters. |
 | Tap `e`+`r`, then `j`. | You get `$`. |
 
 The number row still works. When I'm holding my phone in my left hand, I can type a long phone number with just my right hand.
