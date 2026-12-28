@@ -153,9 +153,11 @@ On the Moonlander, a chord typed after a layer chord fails if its keys mean some
 - **df** then **df** types `[f` instead of keeping the Numbers & Symbols layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
 - **df** then **sf** then `j` types `\fj` instead of `$`, because on Numbers & Symbols `s` is `\` and `f` is `]`.
 
-Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`. kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
+kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
 
 **Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the Numbers & Symbols layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
+
+**Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, **jl** then **df** then `j` types `$`. This is the order the README teaches.
 
 **Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers & Symbols layer, `d` and `f` pressed together would turn Numbers & Symbols on again instead of typing `[]`.
 
