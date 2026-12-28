@@ -83,7 +83,7 @@ With kanata, you have about a second after releasing a sticky key to press the n
 
 You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then one final keycap.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 
-Each sequence makes one keystroke. The bullet-proof way to type the next one is to tap the whole sequence again.
+Holding one chord or modifier works when that's all you need, like holding `d`+`f` to type several digits. When each keystroke needs a sequence, the bullet-proof way is to tap the whole sequence again for each one.
 
 | Try it | What happens |
 |---|---|
