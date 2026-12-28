@@ -56,7 +56,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 
 ## Modifier keys
 
-**Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
+**Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar hurts my thumbs.
 
 **Solution:** I made one-handed chords for all four modifiers, including Shift. The Modifier Chords section of the [cheat sheet](#cheat-sheet) shows them all.
 
