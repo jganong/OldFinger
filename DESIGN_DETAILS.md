@@ -92,7 +92,7 @@ Exactly the Numbers & Symbols layer with Shift held. That rule has no exceptions
 
 ### Arrows & Function Keys (`e`+`f` or `j`+`i`)
 
-- Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Mouse & Media: `e` up, `s` left, `d` down, `f` right.
+- Left hand, arrows in an upside-down T, the same keycaps and directions as the mouse keys on Mouse & Media: `e` up, `s` left, `d` down, `f` right.
 - Right hand, function keys where Numbers & Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
 - Enter on `;`, so Enter is on the same key as Space, one chord away. See [Why Enter takes a chord](#why-enter-takes-a-chord).
 
@@ -152,4 +152,4 @@ OldFinger covers the basics without using your thumbs, but everyone also needs a
 
 **Eight or more: a new layer.** Once you have eight or more, give them a layer of their own, so they can sit on the home row. Adding a layer is easy. On the right hand, `m`+`k` isn't used by any chord yet. Its mirror on the left hand is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so define both, the way Mouse & Media accepts both `c`+`v` and `x`+`c`. In kanata that means one more `deflayer` and three more lines in `defchordsv2`; in Oryx, one more layer and three more combos.
 
-**Even more: keycaps outside the easy-reach zone.** If a new layer still isn't enough, also use the keycaps outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. OldFinger doesn't change the number row, the function keys, the arrow keys, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those keycaps prime spots for keystrokes of your own. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
+**Even more: keycaps outside the easy-reach zone.** If a new layer still isn't enough, also use the keycaps outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. OldFinger doesn't change the number row, the function-key row, the arrow keycaps, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those keycaps prime spots for keystrokes of your own. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
