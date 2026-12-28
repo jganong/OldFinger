@@ -77,6 +77,15 @@ Toggles (press once to turn a modifier or layer on, press again to turn it off) 
 
 Tapping the same sticky modifier twice is harmless: it stays on for one key, just as with one tap. On the Moonlander that isn't true of layers; see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 
+**Holding instead of repeating.** If your fingers stretch far enough, you can hold a modifier and a layer chord down at the same time and tap several keycaps, instead of tapping the whole sequence again for each keystroke. This mostly defeats the purpose of OldFinger, which is to avoid holding keys down, so whether it's worth it is up to you.
+
+| Try it in a text editor | What happens |
+|---|---|
+| With your right hand, hold right Shift and `j`+`i` together. With your left hand, tap `s` three times. | Shift+Left three times selects the three characters to the left of the cursor. |
+| Keep holding, and tap `e`. | Shift+Up extends the selection up one line. |
+| Keep holding, and tap `f` twice. | Shift+Right twice shrinks the selection again. |
+| Let go of everything. | The keycaps go back to typing letters. |
+
 ## Layers
 
 A key that a layer doesn't list types what it types on the base layer. For example, on Mouse & Media, `;` is still Space, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
