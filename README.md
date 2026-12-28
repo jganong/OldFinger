@@ -148,7 +148,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the arrow keycaps takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer, in the same upside-down T as the arrow keycaps on most keyboards: `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
+**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer. They keep the upside-down T shape of the arrow keycaps on most keyboards, but sit in the same easy-to-reach place on every keyboard: `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
 
 Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer. See the [cheat sheet](#cheat-sheet).
 
