@@ -148,16 +148,16 @@ With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, 
 
 ## Known bug: chords after a layer chord on the Moonlander
 
-On the Moonlander, a chord typed after a layer chord fails if its keys mean something else on that layer. The keys type their layer characters instead, and the first one uses up the sticky layer. For example:
+On the Moonlander, a chord typed after a layer chord fails if its keycaps mean something else on that layer. The keycaps type their layer characters instead, and the first one uses up the sticky layer. For example:
 
-- **df** then **df** types `[f` instead of keeping the Numbers & Symbols layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
-- **df** then **sf** then `j` types `\fj` instead of `$`, because on Numbers & Symbols `s` is `\` and `f` is `]`.
+- `d`+`f` then `d`+`f` types `[f` instead of keeping the Numbers & Symbols layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
+- `d`+`f` then `s`+`f` then `j` types `\fj` instead of `$`, because on Numbers & Symbols `s` is `\` and `f` is `]`.
 
 kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
 
 **Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the Numbers & Symbols layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
 
-**Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, **jl** then **df** then `j` types `$`. This is the order the README teaches.
+**Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, `j`+`l` then `d`+`f` then `j` types `$`. This is the order the README teaches in [Holding keys down](README.md#holding-keys-down).
 
 **Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers & Symbols layer, `d` and `f` pressed together would turn Numbers & Symbols on again instead of typing `[]`.
 
