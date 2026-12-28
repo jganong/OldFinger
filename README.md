@@ -81,7 +81,9 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 
 With kanata, you have about a second after releasing a sticky key to press the next key. You can [give yourself more time](DESIGN_DETAILS.md#timing).
 
-You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then one final keycap.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander). Repeat the sequence for each new keystroke.
+You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then one final keycap.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+
+Each sequence makes one keystroke. The bullet-proof way to type the next one is to tap the whole sequence again. If your fingers stretch far enough, you can instead hold some modifier and layer chords down together and tap several keycaps, but whether that's comfortable is up to you.
 
 | Try it | What happens |
 |---|---|
