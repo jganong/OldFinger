@@ -4,8 +4,6 @@
 
 I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without using my thumbs unless I want to.
 
-In this guide, a **keycap** is a key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it.
-
 ## Cheat sheet
 
 [![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=oldfinger4)](https://jganong.github.io/OldFinger/cheatsheet.html)
@@ -20,6 +18,8 @@ There are two versions of OldFinger. Which one you use depends on your keyboard:
 - **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
 
 I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: use the Moonlander when you have it with you, and kanata on every other keyboard. With kanata, I can be productive with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
+
+In this guide, a **keycap** is a key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it.
 
 I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some keystrokes on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
