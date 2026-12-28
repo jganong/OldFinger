@@ -48,7 +48,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 
 **Gripe:** The long pinky reach to Backspace hurts.
 
-**Solution:** **Caps Lock is Backspace**, right next to where my left pinky rests.
+**Solution:** I made Caps Lock a Backspace, right next to where my left pinky rests. On the Moonlander, it's the keycap to the left of `a`.
 
 | Try it in a text editor | What happens |
 |---|---|
