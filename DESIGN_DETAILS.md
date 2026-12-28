@@ -2,7 +2,22 @@
 
 This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear Pending work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
-**Names differ between the tools.** On the Moonlander (in ZSA's Oryx configurator and in QMK), chords are called *combos* and sticky keys are called *one-shot* keys. kanata calls them chords and one-shots. This document mostly says chords and sticky keys. It also says **keycap** for a physical key you press, named by the label printed on it, and **keystroke** for what is sent to the computer when you press it.
+**Names differ between the tools.** On the Moonlander (in ZSA's Oryx configurator and in QMK), chords are called *combos* and sticky keys are called *one-shot* keys. kanata calls them chords and one-shots. This document mostly says chords and sticky keys.
+
+## Glossary
+
+- **Base layer:** what the keycaps do when no layer is on. See [Base layer](#base-layer).
+- **Chord:** two or three keycaps of one hand tapped at the same moment, written with plus signs, like `d`+`f`. The keycaps can go down in any order within about 50 ms. Oryx and QMK call it a *combo*. See [Chords](#chords).
+- **Clear Pending:** the `` ` `` keycap above Tab. It cancels any sticky modifier or layer that is waiting, and types nothing. See [The Clear Pending key](#the-clear-pending-key).
+- **Combo:** Oryx's and QMK's name for a chord.
+- **Easy-reach zone:** the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. See [The shared-keys rule](#the-shared-keys-rule).
+- **Keycap:** a physical key you press, named by the label printed on it on a standard US keyboard.
+- **Keystroke:** what is sent to the computer when you press a keycap.
+- **Layer:** a set of new keystrokes for some keycaps, turned on by a chord. Keycaps that a layer doesn't change keep their base-layer keystrokes. See [Layers](#layers).
+- **Mirror image:** the same chord on the other hand. For example, `s`+`f` and `j`+`l` are both Shift. See [Chords](#chords).
+- **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super, Windows or Command).
+- **One-shot:** kanata's and QMK's name for a sticky key.
+- **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. Hold it instead to keep it on for several keystrokes. See [Sticky keys, not toggles](#sticky-keys-not-toggles).
 
 ## Goals
 

@@ -27,11 +27,11 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 **Solution:** I put Space and Enter on the semicolon key, where my right pinky rests.
 
-In this guide, a **keycap** is a physical key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it.
+In this guide, a [**keycap**](DESIGN_DETAILS.md#glossary) is a physical key you press, named by the label printed on it, and a [**keystroke**](DESIGN_DETAILS.md#glossary) is what OldFinger sends to the computer when you press it.
 
 Moving Space may be the hardest change to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or the thumb keys on the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too.
 
-Tapping two or three keys of one hand at the same moment is called a **chord**. I write a chord with plus signs: `d`+`f` turns on the Numbers & Symbols layer, where the semicolon key types a real semicolon instead of Space.
+Tapping two or three keys of one hand at the same moment is called a [**chord**](DESIGN_DETAILS.md#glossary). I write a chord with plus signs: `d`+`f` turns on the Numbers & Symbols [layer](DESIGN_DETAILS.md#glossary), where the semicolon key types a real semicolon instead of Space.
 
 The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
@@ -63,7 +63,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 | Try it | What happens |
 |---|---|
 | Tap `j`+`l` with your right hand, let go, then tap `a` with your left. | Shift gives you a capital `A`. |
-| Tap `s`+`f` with your left hand, let go, then tap `j` with your right. | Shift gives you a capital `J`. `s`+`f` is the mirror image of `j`+`l`. |
+| Tap `s`+`f` with your left hand, let go, then tap `j` with your right. | Shift gives you a capital `J`. `s`+`f` is the [mirror image](DESIGN_DETAILS.md#glossary) of `j`+`l`. |
 | In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. |
 | Tap `j`+`l`, then `/`. | Shift gives you a question mark: `?`. |
 | On Linux, in most apps, tap `k`+`l`, then `a`. | Ctrl+A selects everything. |
@@ -74,10 +74,10 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 
 **Gripe:** My pinky gets tired holding Shift.
 
-**Solution:** I made the modifier chords, the physical modifier keys and the layer chords sticky. A **sticky** key stays on after you let go of it, until you press the next key.
+**Solution:** I made the modifier chords, the physical modifier keys and the layer chords sticky. A [**sticky**](DESIGN_DETAILS.md#glossary) key stays on after you let go of it, until you press the next key.
 
 - **Hold** a chord to use it for several keystrokes. Release it when you're done.
-- If you tap a sticky key by mistake, tap **Clear Pending** to cancel it. Clear Pending is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
+- If you tap a sticky key by mistake, tap [**Clear Pending**](DESIGN_DETAILS.md#glossary) to cancel it. Clear Pending is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
 
 With kanata, you have about a second after releasing a sticky key to press the next key. You can [give yourself more time](DESIGN_DETAILS.md#timing).
 
@@ -148,7 +148,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the arrow keycaps takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer. They keep the upside-down T shape of the arrow keycaps on most keyboards, but sit in the same place on every keyboard, in the left hand's [easy-reach zone](DESIGN_DETAILS.md#the-shared-keys-rule): `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
+**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer. They keep the upside-down T shape of the arrow keycaps on most keyboards, but sit in the same place on every keyboard, in the left hand's [easy-reach zone](DESIGN_DETAILS.md#glossary): `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
 
 Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer. See the [cheat sheet](#cheat-sheet).
 
