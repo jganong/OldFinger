@@ -81,7 +81,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 
 With kanata, you have about a second after releasing a sticky key to press the next key. You can [give yourself more time](DESIGN_DETAILS.md#timing).
 
-You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then the key.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander). Repeat the sequence for each new keystroke.
+You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then the keycap.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander). Repeat the sequence for each new keystroke.
 
 | Try it | What happens |
 |---|---|
@@ -95,11 +95,11 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 
 ## Numbers & Symbols
 
-**Gripe:** Even after 50 years of typing, I still can't reliably hit the keys on the number row.
+**Gripe:** Even after 50 years of typing, I still can't reliably hit the keycaps on the number row.
 
 **Solution:** I put a number pad under my right hand. Tap `d`+`f` with your left hand to type one digit, or hold it to type several.
 
-| Right-hand keys | Digits |
+| Right-hand keycaps | Digits |
 |---|---|
 | `u` `i` `o` `p` | `7` `8` `9` `0` |
 | `j` `k` `l` | `4` `5` `6` |
@@ -148,7 +148,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the arrow keycaps takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer, in the same upside-down T as the arrow keys on most keyboards: `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
+**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer, in the same upside-down T as the arrow keycaps on most keyboards: `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
 
 Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer. See the [cheat sheet](#cheat-sheet).
 
@@ -166,7 +166,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 
 **Solution:** I put my media keys on the Mouse & Media layer, under my right hand, mostly on the home row. I've tested them on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
 
-| Try it | What the keyboard sends |
+| Try it | Keystroke sent |
 |---|---|
 | Tap `c`+`v`, then `o`. | Volume up |
 | Tap `c`+`v`, then `.`. | Volume down |
@@ -182,7 +182,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 
 **Gripe:** Copying and pasting in a terminal needs Ctrl and Shift together, which is two awkward reaches.
 
-**Solution:** Because the modifier chords are sticky, I never have to hold Ctrl down. I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn, and both stay on for the next key.
+**Solution:** Because the modifier chords are sticky, I never have to hold Ctrl down. I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn, and both stay on for the next keystroke.
 
 Select a word and try the copy sequence. Then put the cursor where you want the word and try the paste sequence.
 
