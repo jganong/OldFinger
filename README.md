@@ -14,7 +14,7 @@ In this guide, a **keycap** is a key you press, named by the label printed on it
 
 ## Installation overview
 
-OldFinger comes in two versions:
+There are two versions of OldFinger. Which one you use depends on your keyboard:
 
 - **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [OldFinger layout in Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer.
 - **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
