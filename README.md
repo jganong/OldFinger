@@ -27,7 +27,7 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 **Solution:** I put Space and Enter on the semicolon key, where my right pinky rests.
 
-In this guide, a **keycap** is a key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it.
+In this guide, a **keycap** is a physical key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it.
 
 Moving Space may be the hardest change to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or the thumb keys on the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too.
 
