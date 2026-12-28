@@ -119,7 +119,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** I rarely use the function keys, and their keycaps are hard to reach when I do need them.
 
-**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keycaps as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keys to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
+**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keycaps as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keycaps to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
 
 | Try it in Firefox on Linux | What happens |
 |---|---|
@@ -148,7 +148,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the arrow keycaps takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer, in the same upside-down T as the arrow keys on most keyboards: `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keys, so the cursor and the pointer move the same way.
+**Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer, in the same upside-down T as the arrow keys on most keyboards: `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
 
 Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer. See the [cheat sheet](#cheat-sheet).
 
