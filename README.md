@@ -12,14 +12,14 @@ I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without usi
 
 ## Installation overview
 
-OldFinger comes in two versions that put the same keys in the same places:
+In this guide, a **keycap** is a key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it. OldFinger comes in two versions that put the same keystrokes on the same keycaps:
 
 - **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [OldFinger layout in Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer.
 - **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
 
 I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: use the Moonlander when you have it with you, and kanata on every other keyboard. With kanata, I can be productive with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
 
-I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some keys on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
+I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some keystrokes on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
 ## The semicolon key
 
@@ -27,7 +27,7 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 **Solution:** I put Space and Enter on the semicolon key, where my right pinky rests.
 
-Moving Space may be the hardest change to get used to. Space is the most common key, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or the thumb keys on the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too.
+Moving Space may be the hardest change to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or the thumb keys on the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too.
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a chord with plus signs: `d`+`f` turns on the Numbers & Symbols layer, where the semicolon key types a real semicolon instead of Space.
 
@@ -115,9 +115,9 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 ## Function keys
 
-**Gripe:** I rarely use the function keys, and they're hard to reach when I do need them.
+**Gripe:** I rarely use the function keys, and their keycaps are hard to reach when I do need them.
 
-**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keys as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keys to the right of the number pad. OldFinger only sends the key; each app decides what it does.
+**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keycaps as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keys to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
 
 | Try it in Firefox on Linux | What happens |
 |---|---|
@@ -144,7 +144,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 ## Arrow keys
 
-**Gripe:** Reaching for the arrow keys takes my right hand off the home row. They're in a different place on every keyboard I've tried.
+**Gripe:** Reaching for the arrow keycaps takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
 **Solution:** I put the arrows under my left hand on the Arrows & Function Keys layer, in the same upside-down T as the arrow keys on most keyboards: `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keys, so the cursor and the pointer move the same way.
 
@@ -160,7 +160,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 
 ## Media keys
 
-**Gripe:** Media keys move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
+**Gripe:** Media keycaps move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
 **Solution:** I put my media keys on the Mouse & Media layer, under my right hand, mostly on the home row. I've tested them on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
 
