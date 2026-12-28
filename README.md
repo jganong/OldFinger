@@ -19,15 +19,15 @@ There are two versions of OldFinger. Which one you use depends on your keyboard:
 
 I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: use the Moonlander when you have it with you, and kanata on every other keyboard. With kanata, I can be productive with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
 
-In this guide, a **keycap** is a key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it.
-
-I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some keystrokes on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
+I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some of the Mouse & Media layer doesn't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
 ## The semicolon key
 
 **Gripe:** Hitting Space with my thumb hurts, and so does the long pinky reach to Enter.
 
 **Solution:** I put Space and Enter on the semicolon key, where my right pinky rests.
+
+In this guide, a **keycap** is a key you press, named by the label printed on it, and a **keystroke** is what OldFinger sends to the computer when you press it.
 
 Moving Space may be the hardest change to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or the thumb keys on the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too.
 
