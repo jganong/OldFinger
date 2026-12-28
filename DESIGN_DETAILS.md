@@ -84,7 +84,6 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 | With your right hand, hold right Shift and `j`+`i` together. With your left hand, tap `s` three times. | Shift+Left three times selects the three characters to the left of the cursor. |
 | Keep holding, and tap `e`. | Shift+Up extends the selection up one line. |
 | Keep holding, and tap `f` twice. | Shift+Right twice shrinks the selection again. |
-| Let go of everything. | The keycaps go back to typing letters. |
 
 ## Layers
 
