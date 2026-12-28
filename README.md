@@ -74,7 +74,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 
 **Gripe:** My pinky gets tired holding Shift.
 
-**Solution:** I made the modifier chords, the physical modifier keys and the layer chords sticky. A [**sticky**](DESIGN_DETAILS.md#glossary) key stays on after you let go of it, until you press the next key.
+**Solution:** I made the modifier chords, the modifier keycaps and the layer chords sticky. A [**sticky**](DESIGN_DETAILS.md#glossary) key stays on after you let go of it, until you press the next key.
 
 - **Hold** a chord to use it for several keystrokes. Release it when you're done.
 - If you tap a sticky key by mistake, tap [**Clear Pending**](DESIGN_DETAILS.md#glossary) to cancel it. Clear Pending is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
