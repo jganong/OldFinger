@@ -82,8 +82,6 @@ Home row mods also worked well at first, but as I got faster I ran into timing p
 
 Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key. The cost is that the stack lasts for one key, so repeating Shift+Alt+key means chording the whole sequence again.
 
-Toggles (press once to turn a modifier or layer on, press again to turn it off) would avoid that, but they were left out on purpose: with toggles you have to keep track of which modifiers and layers are on, and that mental load is exactly what this layout tries to remove. With a sticky key there is nothing to remember, because everything turns itself off after one key.
-
 Tapping the same sticky modifier twice is harmless: it stays on for one key, just as with one tap. On the Moonlander that isn't true of layers; see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 
 **Holding instead of repeating.** If your fingers stretch far enough, you can hold a modifier and a layer chord down at the same time and tap several keycaps, instead of tapping the whole sequence again for each keystroke. This mostly defeats the purpose of OldFinger, which is to avoid holding keys down, so whether it's worth it is up to you.
