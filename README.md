@@ -19,7 +19,7 @@ There are two versions of OldFinger. Which one you use depends on your keyboard:
 
 I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: use the Moonlander when you have it with you, and kanata on every other keyboard. With kanata, I can be productive with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
 
-I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [parts of the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
+I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [parts of the Custom layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
 ## The semicolon key
 
@@ -42,7 +42,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
 | Tap `d`+`f`, then `;`. | You get a semicolon: `;`, from the Numbers & Symbols layer. |
 | Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
-| Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
+| Tap `c`+`v`, then `;`. | Enter starts a new line, from the MouseFN layer. |
 
 ## Backspace
 
@@ -64,7 +64,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 |---|---|
 | Tap `j`+`l` with your right hand, let go, then tap `a` with your left. | Shift gives you a capital `A`. |
 | Tap `s`+`f` with your left hand, let go, then tap `j` with your right. | Shift gives you a capital `J`. `s`+`f` is the [mirror image](DESIGN_DETAILS.md#glossary) of `j`+`l`. |
-| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. |
+| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Cursor layer. |
 | Tap `j`+`l`, then `/`. | Shift gives you a question mark: `?`. |
 | On Linux, in most apps, tap `k`+`l`, then `a`. | Ctrl+A selects everything. |
 | On Linux, in a web browser, tap `a`+`s`+`d`, then `j`+`i`, then `s`. | Alt+Left goes back a page. |
@@ -90,7 +90,7 @@ When each keystroke needs a sequence of chords, the bullet-proof way is to tap t
 | Tap right Shift, let go, then tap `a`. | `A`, the same as with the `j`+`l` chord. |
 | In a web browser on Linux, tap `k`+`l`, then `j`+`l`, then `t`. | Ctrl+Shift+T reopens the tab you just closed. |
 | In a web browser on a Mac, tap `j`+`k`+`l`, then `j`+`l`, then `t`. | Command+Shift+T reopens the tab you just closed. |
-| In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. |
+| In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Cursor layer. |
 | In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `j`+`i`, then `s`. | Option+Shift+Left selects the word to the left of the cursor. |
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers & Symbols layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear Pending, then `j`. | Clear Pending cancels Ctrl, so you get a plain `j`. |
@@ -121,20 +121,20 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** I rarely use the function keys, and their keycaps are hard to reach when I do need them.
 
-**Solution:** I put the function keys on the Arrows & Function Keys layer, on the same keycaps as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keycaps to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
+**Solution:** I put the function keys on the MouseFN layer, on the same keycaps as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keycaps to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
 
 | Try it in Firefox on Linux | What happens |
 |---|---|
-| Tap `e`+`f`, then `k`. | F5 reloads the page. |
-| Tap `e`+`f`, then `p`. | F10 shows the menu bar. |
-| Tap `e`+`f`, then `[`. | F11 toggles full screen. |
-| Tap `e`+`f`, then `'`. | F12 toggles the developer tools. |
+| Tap `c`+`v`, then `k`. | F5 reloads the page. |
+| Tap `c`+`v`, then `p`. | F10 shows the menu bar. |
+| Tap `c`+`v`, then `[`. | F11 toggles full screen. |
+| Tap `c`+`v`, then `'`. | F12 toggles the developer tools. |
 
 ## The mouse
 
 **Gripe:** Reaching for the mouse strains my elbow.
 
-**Solution:** I use the Mouse & Media layer to move the pointer and click.
+**Solution:** I use the MouseFN layer to move the pointer and click.
 
 | Try it anywhere | What happens |
 |---|---|
@@ -150,9 +150,9 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the arrow keycaps takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**Solution:** I put the arrows on the Arrows & Function Keys layer. They keep the upside-down T shape of the arrow keycaps on most keyboards, but sit in the same place on every keyboard, in the left hand's [easy-reach zone](DESIGN_DETAILS.md#glossary): `e` up, `s` left, `d` down, `f` right. The mouse keys on Mouse & Media use the same keycaps, so the cursor and the pointer move the same way.
+**Solution:** I put the arrows on the Cursor layer. They keep the upside-down T shape of the arrow keycaps on most keyboards, but sit in the same place on every keyboard, in the left hand's [easy-reach zone](DESIGN_DETAILS.md#glossary): `e` up, `s` left, `d` down, `f` right. The mouse keys on MouseFN use the same keycaps, so the cursor and the pointer move the same way.
 
-Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer. See the [cheat sheet](#cheat-sheet).
+Home, End, Page Up, Page Down, Insert and Delete are on the Cursor layer too, on the right hand's home row, so each hand can stay on the home row.
 
 | Try it in a text editor | What happens |
 |---|---|
@@ -161,23 +161,23 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse & Media layer.
 | Tap `j`+`i`, then `e`. | The cursor moves up one line. |
 | Tap `j`+`i`, then `f`. | The cursor moves right one character. |
 | Hold `j`+`i` and tap `s` three times. | The cursor moves left three characters. |
+| Tap `e`+`f`, then `h`. | Home: the cursor moves to the start of the line. |
+| Tap `e`+`f`, then `j`. | End: the cursor moves to the end of the line. |
 
 ## Media keys
 
 **Gripe:** Media keycaps move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
-**Solution:** I put my media keys on the Mouse & Media layer, under my right hand, mostly on the home row. I've tested them on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
+**Solution:** I put my media keys on the Custom layer, on my right hand's home row. The left hand is free, so you can add your own keys there. I've tested them on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
 
 | Try it | Keystroke sent |
 |---|---|
-| Tap `c`+`v`, then `o`. | Volume up |
-| Tap `c`+`v`, then `.`. | Volume down |
-| Tap `c`+`v`, then `k`. | Play or pause |
-| While music is playing, tap `c`+`v`, then `j`. | Next track |
-| Tap `c`+`v`, then `l`. | Mute or unmute |
-| On Linux, tap `c`+`v`, then `;`. | Brightness up |
-| On Linux, tap `c`+`v`, then `'`. | Brightness down |
-| On Linux, tap `c`+`v`, then `p`. | Print Screen |
+| Tap `m`+`k`, then `h`. | Volume up |
+| Tap `m`+`k`, then `j`. | Volume down |
+| Tap `m`+`k`, then `k`. | Mute or unmute |
+| On Linux, tap `m`+`k`, then `l`. | Brightness up |
+| On Linux, tap `m`+`k`, then `;`. | Brightness down |
+| On Linux, tap `m`+`k`, then `'`. | Print Screen |
 | On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Shifted Numbers & Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
 ## Copy and paste
