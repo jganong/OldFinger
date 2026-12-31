@@ -21,7 +21,9 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 - **One-shot:** the name for a sticky key in the kanata, Oryx and QMK docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 - **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. Hold it instead to keep it on for several keystrokes. See [Sticky keys](#sticky-keys).
 
-## Goals
+## Design rules
+
+These rules serve the goals above.
 
 1. **No thumbs needed.** The thumbs are the problem joint, so nothing requires them.
 2. **No holding.** Every modifier and layer, chord or key, is sticky (a "one-shot"): tap it, release, press the next key. It lasts for one key press, or for as long as you hold it.
@@ -32,8 +34,6 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 ## The shared-keys rule
 
 The layout lives in the **easy-reach zone**: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keys. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
-
-**Ctrl+Shift with one pinky.** Most keyboards have left Ctrl directly below left Shift, so the side of the left pinky can press both keys at once. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. Where right Ctrl sits below right Shift, the right pinky can do the same. That's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand. On any keyboard, the chords `s`+`d` (Ctrl) and `j`+`l` (Shift) also work. OldFinger no longer remaps the key below right Shift: it is Right Ctrl on some keyboards, an arrow or a Copilot key on others, and missing on some, and I found no clean way to handle all of them.
 
 ## Base layer
 
@@ -96,7 +96,7 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 
 The kanata version makes the keys directly below each Shift sticky Ctrl. This can't be universal, because not every keyboard has a Ctrl key there: ThinkPads and Macs put Fn in the bottom-left corner, many laptops have no right Ctrl, and a keyboard such as the ZSA Voyager has no row below Shift at all. So it is optional. Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
 
-Where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift: press both keys at once with the side of one pinky.
+Where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift: press both keys at once with the side of one pinky. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. With the right pinky that's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand.
 
 **Choosing the keys in kanata.** By default kanata makes left Ctrl and right Ctrl sticky. To use different keys, open `oldfinger.kbd`, find the comment marked `ADAPT TO YOUR KEYBOARD`, and replace `lctl` and `rctl` on the last line of `defsrc` with other key names, such as `rght` for the Right arrow.
 
