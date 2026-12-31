@@ -1,5 +1,7 @@
 # OldFinger: the design
 
+My goals for OldFinger are comfort, accuracy, less tension in my hands and less to keep track of in my head. Speed comes second to all of them.
+
 This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear Pending work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
 **Names differ between the tools.** On the Moonlander (in ZSA's Oryx configurator and in QMK), chords are called *combos* and sticky keys are called *one-shot* keys. kanata calls them chords and one-shots. This document mostly says chords and sticky keys.
