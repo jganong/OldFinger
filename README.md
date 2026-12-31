@@ -29,7 +29,7 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 In this guide, a [**keycap**](DESIGN_DETAILS.md#glossary) is a physical key you press, named by the label printed on it, and a [**keystroke**](DESIGN_DETAILS.md#glossary) is what OldFinger sends to the computer when you press it.
 
-Moving Space, and moving Enter to the semicolon keycap too, may be the hardest changes to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or, on the Moonlander, the top thumb keycap on either side, so my pinky doesn't do all the work. A laptop's Enter key still works too.
+Moving Space, and moving Enter to the semicolon key too, may be the hardest changes to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or, on the Moonlander, the top thumb keycap on either side, so my pinky doesn't do all the work. A laptop's Enter key still works too.
 
 Tapping two or three keycaps of one hand at the same moment is called a [**chord**](DESIGN_DETAILS.md#glossary). I write a chord with plus signs: `d`+`f` turns on the NumbSym [layer](DESIGN_DETAILS.md#glossary), where the semicolon key types a real semicolon instead of Space.
 
