@@ -192,6 +192,6 @@ If you have many keystrokes of your own, most of them are probably ones you rare
 
 ## How I tested it
 
-I changed the design a little at a time, editing the Moonlander layout at [layout.new](https://layout.new) in Google Chrome. After each change I typed with it for about 20 minutes, then stopped and did a hand stretch. If I burped during the stretch, that told me the change was putting tension in my hands, so I undid it or tried something else.
+I changed the design a little at a time, editing the Moonlander layout at [layout.new](https://layout.new) in Google Chrome. After each change I typed with it for about 20 minutes, then stopped and did a hand stretch. If I burped during the stretch, that told me the change was putting tension in my hands, so I undid it or tried something else. When I found a design I liked, Claude read the layout through ZSA's API and updated `oldfinger.kbd` to match, so the kanata version stayed in sync with the Moonlander.
 
 None of this is scientific, and I don't know whether it will work for anyone else. But it works for me: at the end of the day, my thumbs hurt less.
