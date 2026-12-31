@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without usi
 
 ## Cheat sheet
 
-[![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=oldfinger4)](https://jganong.github.io/OldFinger/cheatsheet.html)
+[![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Function Keys, Arrows & Navigation, and Media layers](cheatsheet.png?v=oldfinger5)](https://jganong.github.io/OldFinger/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/OldFinger/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
