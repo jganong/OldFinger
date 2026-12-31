@@ -189,3 +189,9 @@ OldFinger covers the basics without using your thumbs, but everyone also needs a
 The left hand of the Custom layer (`m`+`k`, `d`+`c` or `d`+`v`) is empty and ready for them, home row included. In kanata, fill in the blanks in `deflayer custom`; in Oryx, fill in the Custom layer.
 
 If you have many keystrokes of your own, most of them are probably ones you rarely use, so it's fine to put them on keycaps that are hard to reach, such as the number row or the function-key row.
+
+## How I tested it
+
+I changed the design a little at a time, editing the Moonlander layout at [layout.new](https://layout.new) in Google Chrome. After each change I typed with it for about 20 minutes, then stopped and did a hand stretch. If I burped during the stretch, that told me the change was putting tension in my hands, so I undid it or tried something else.
+
+None of this is scientific, and I don't know whether it will work for anyone else. But it works for me: at the end of the day, my thumbs hurt less.
