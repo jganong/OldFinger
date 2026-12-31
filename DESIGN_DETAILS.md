@@ -70,6 +70,12 @@ Every chord is typed with one hand, and every chord also has a mirror image on t
 | In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Cursor layer. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
 | On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
 
+## Why not home row mods
+
+With home row mods, a home row key types its letter when tapped and acts as a modifier when held. Holding keys down is the kind of strain OldFinger tries to avoid, and holding a modifier on the home row brought back the same hand fatigue for me.
+
+Home row mods also worked well at first, but as I got faster I ran into timing problems: a letter held a little too long became a modifier I didn't mean. Those surprise modifiers made me tense, which is the opposite of what I want from a keyboard. OldFinger's chords haven't given me timing problems.
+
 ## Sticky keys, not toggles
 
 Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key. The cost is that the stack lasts for one key, so repeating Shift+Alt+key means chording the whole sequence again.
