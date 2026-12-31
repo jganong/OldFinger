@@ -94,6 +94,14 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 | Keep holding, and tap `e`. | Shift+Up extends the selection up one line. |
 | Keep holding, and tap `f` twice. | Shift+Right twice shrinks the selection again. |
 
+## Optional: sticky Ctrl below Shift
+
+The kanata version makes the keys directly below each Shift sticky Ctrl. This can't be universal, because not every keyboard has a Ctrl key there: ThinkPads and Macs put Fn in the bottom-left corner, many laptops have no right Ctrl, and a keyboard such as the ZSA Voyager has no row below Shift at all. So it is optional. Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
+
+Where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift: press both keys at once with the side of one pinky.
+
+**Choosing the keys in kanata.** By default kanata makes left Ctrl and right Ctrl sticky. To use different keys, open `oldfinger.kbd`, find the comment marked `ADAPT TO YOUR KEYBOARD`, and replace `lctl` and `rctl` on the last line of `defsrc` with other key names, such as `rght` for the Right arrow.
+
 ## Layers
 
 A key that a layer doesn't list types what it types on the base layer. For example, on Cursor, `q` still types `q`, and on every layer the unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
