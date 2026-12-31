@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without usi
 
 ## Cheat sheet
 
-[![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, MouseFN, Cursor, and Custom layers](cheatsheet.png?v=oldfinger6)](https://jganong.github.io/OldFinger/cheatsheet.html)
+[![OldFinger keyboard layout showing the base layer, modifiers, and NumbSym, Shifted, MouseFN, Cursor, and Custom layers](cheatsheet.png?v=oldfinger7)](https://jganong.github.io/OldFinger/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/OldFinger/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
@@ -31,7 +31,7 @@ In this guide, a [**keycap**](DESIGN_DETAILS.md#glossary) is a physical key you 
 
 Moving Space may be the hardest change to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can also still use the space bar, or, on the Moonlander, the top thumb keycap on either side, so my pinky doesn't do all the work. A laptop's Enter key still works too.
 
-Tapping two or three keycaps of one hand at the same moment is called a [**chord**](DESIGN_DETAILS.md#glossary). I write a chord with plus signs: `d`+`f` turns on the Numbers & Symbols [layer](DESIGN_DETAILS.md#glossary), where the semicolon key types a real semicolon instead of Space.
+Tapping two or three keycaps of one hand at the same moment is called a [**chord**](DESIGN_DETAILS.md#glossary). I write a chord with plus signs: `d`+`f` turns on the NumbSym [layer](DESIGN_DETAILS.md#glossary), where the semicolon key types a real semicolon instead of Space.
 
 The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
@@ -40,8 +40,8 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 | Try it in a text editor | What happens |
 |---|---|
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
-| Tap `d`+`f`, then `;`. | You get a semicolon: `;`, from the Numbers & Symbols layer. |
-| Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
+| Tap `d`+`f`, then `;`. | You get a semicolon: `;`, from the NumbSym layer. |
+| Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted layer. |
 | Tap `c`+`v`, then `;`. | Enter starts a new line, from the MouseFN layer. |
 
 ## Backspace
@@ -92,7 +92,7 @@ When each keystroke needs a sequence of chords, the bullet-proof way is to tap t
 | In a web browser on a Mac, tap `j`+`k`+`l`, then `j`+`l`, then `t`. | Command+Shift+T reopens the tab you just closed. |
 | In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Cursor layer. |
 | In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `j`+`i`, then `s`. | Option+Shift+Left selects the word to the left of the cursor. |
-| Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers & Symbols layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
+| Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the NumbSym layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear Pending, then `j`. | Clear Pending cancels Ctrl, so you get a plain `j`. |
 
 ## Numbers & Symbols
@@ -107,7 +107,7 @@ When each keystroke needs a sequence of chords, the bullet-proof way is to tap t
 | `j` `k` `l` | `4` `5` `6` |
 | `m` `,` `.` | `1` `2` `3` |
 
-The Shifted Numbers & Symbols layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
+The Shifted layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
 
 | Try it in a text editor | What happens |
 |---|---|
@@ -121,7 +121,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** I rarely use the function keys, and their keycaps are hard to reach when I do need them.
 
-**Solution:** I put the function keys on the MouseFN layer, on the same keycaps as the digits on the Numbers & Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keycaps to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
+**Solution:** I put the function keys on the MouseFN layer, on the same keycaps as the digits on the NumbSym layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keycaps to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
 
 | Try it in Firefox on Linux | What happens |
 |---|---|
@@ -178,7 +178,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Cursor layer too, on
 | On Linux, tap `m`+`k`, then `l`. | Brightness up |
 | On Linux, tap `m`+`k`, then `;`. | Brightness down |
 | On Linux, tap `m`+`k`, then `'`. | Print Screen |
-| On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Shifted Numbers & Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
+| On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Shifted, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
 ## Copy and paste
 

@@ -53,8 +53,8 @@ Each chord uses two or three keys of one hand (Shift skips the key in between). 
 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
-| Numbers & Symbols layer | `d` `f` | `j` `k` | home row |
-| Shifted Numbers & Symbols layer | `e` `r` | `u` `i` | the row above |
+| NumbSym layer | `d` `f` | `j` `k` | home row |
+| Shifted layer | `e` `r` | `u` `i` | the row above |
 | MouseFN layer | `c` `v`, `x` `c` | `m` `,` | the row below |
 | Cursor layer | `e` `f` | `j` `i` | the row above and the home row |
 | Custom layer | `d` `c`, `d` `v` | `m` `k` | the home row and the row below |
@@ -106,15 +106,15 @@ Where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift: pr
 
 A key that a layer doesn't list types what it types on the base layer. For example, on Cursor, `q` still types `q`, and on every layer the unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
 
-### Numbers & Symbols (`d`+`f` or `j`+`k`)
+### NumbSym (`d`+`f` or `j`+`k`)
 
 - Right hand, a numpad: `7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`.
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` types `;` (on the base layer it is Space), and `'` types `'`.
 
-### Shifted Numbers & Symbols (`e`+`r` or `u`+`i`)
+### Shifted (`e`+`r` or `u`+`i`)
 
-Exactly the Numbers & Symbols layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
+Exactly the NumbSym layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
 
 - Right hand: `& * ( )` on `u i o p`, `$ % ^` on `j k l`, `! @ #` on `m , .`.
 - Left hand: `~` on `a`, `|` on `s`, `{` on `d`, `}` on `f`, `_` on `g`; `+` on `h`.
@@ -123,10 +123,10 @@ Exactly the Numbers & Symbols layer with Shift held. That rule has no exceptions
 ### MouseFN (`c`+`v`, `x`+`c` or `m`+`,`)
 
 - Left hand, mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
-- Right hand, function keys where Numbers & Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
+- Right hand, function keys where NumbSym has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
 - Enter on `;`, so Enter is on the same key as Space, one chord away. See [Why Enter takes a chord](#why-enter-takes-a-chord).
 
-Each function key is on the same keycap as its digit, the same "you already know it" pattern as Shifted Numbers & Symbols. For shifted function keys, tap Shift before the layer chord.
+Each function key is on the same keycap as its digit, the same "you already know it" pattern as the Shifted layer. For shifted function keys, tap Shift before the layer chord.
 
 ### Cursor (`e`+`f` or `j`+`i`)
 
@@ -141,7 +141,7 @@ The arrows have the shape of the arrow keys on a normal keyboard and of the mous
 - Left hand: free for keystrokes of your own. See [Room for expansion](#room-for-expansion).
 - Screen brightness is Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Macs have no Print Screen key, so on macOS `'` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
-  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted Numbers & Symbols (`e r`), then `j` ($, which is Shift+4).
+  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted (`e r`), then `j` ($, which is Shift+4).
   - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
 ## Why Enter takes a chord
@@ -150,7 +150,7 @@ Everywhere else, the most common keystrokes get the easiest keycaps. Enter is th
 
 ## Lights on the Moonlander
 
-The Moonlander's lights show which layer is on. When a layer turns on, only the keys that do something new on that layer light up, so the lit keys are the ones worth pressing. Each layer has its own color: green for Numbers & Symbols, red for Shifted Numbers & Symbols, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors.
+The Moonlander's lights show which layer is on. When a layer turns on, only the keys that do something new on that layer light up, so the lit keys are the ones worth pressing. Each layer has its own color: green for NumbSym, red for Shifted, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors.
 
 The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key. Lighting a few keys while a sticky modifier is on would be a good project for a QMK hacker. It would mean editing `rgb_matrix_indicators_user` in `keymap.c` to check `get_oneshot_mods()`, and building from the QMK source that Oryx downloads. On a laptop, kanata has no lights to work with, so a Linux hacker might want to add an on-screen indicator that shows which layer or sticky modifier is on, much like the Moonlander lights. kanata can report layer changes over its TCP server (the `--port` option), which would be a place to start.
 
@@ -181,16 +181,16 @@ With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, 
 
 On the Moonlander, a chord typed after a layer chord fails if its keycaps mean something else on that layer. The keycaps type their layer characters instead, and the first one uses up the sticky layer. For example:
 
-- `d`+`f` then `d`+`f` types `[f` instead of keeping the Numbers & Symbols layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
-- `d`+`f` then `s`+`f` then `j` types `\fj` instead of `$`, because on Numbers & Symbols `s` is `\` and `f` is `]`.
+- `d`+`f` then `d`+`f` types `[f` instead of keeping the NumbSym layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
+- `d`+`f` then `s`+`f` then `j` types `\fj` instead of `$`, because on NumbSym `s` is `\` and `f` is `]`.
 
 kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
 
-**Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the Numbers & Symbols layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
+**Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the NumbSym layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
 
 **Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, `j`+`l` then `d`+`f` then `j` types `$`. This is the order the README teaches in [Holding keys down](README.md#holding-keys-down).
 
-**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers & Symbols layer, `d` and `f` pressed together would turn Numbers & Symbols on again instead of typing `[]`.
+**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the NumbSym layer, `d` and `f` pressed together would turn NumbSym on again instead of typing `[]`.
 
 ## Room for expansion
 

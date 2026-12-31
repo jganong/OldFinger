@@ -5,12 +5,12 @@
 ;;   - Every modifier is sticky: Shift, Ctrl, Alt and Meta.
 ;;   - Caps Lock is Backspace; ` is Clear Pending.
 ;;   - Space on ;  Esc on [  Enter on ; in the MouseFN layer
-;;   - Numbers & Symbols layer (d+f or j+k) and Shifted Numbers & Symbols layer (e+r or u+i).
+;;   - NumbSym layer (d+f or j+k) and Shifted layer (e+r or u+i).
 ;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
 ;;       s+d / k+l      Ctrl      s+f / j+l      Shift
 ;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)
 ;;   - MouseFN layer (c+v, x+c or m+,): mouse movement and clicks on the left
-;;     hand, F1 to F12 on the right hand where the Numbers & Symbols layer has
+;;     hand, F1 to F12 on the right hand where the NumbSym layer has
 ;;     its digits, and Enter on ;.
 ;;   - Cursor layer (e+f or j+i): arrows in an upside-down T on e s d f (like
 ;;     the mouse keys on MouseFN), and Home, End, PgUp, PgDn, Ins and Del on
@@ -117,7 +117,7 @@ lctl      rctl      lalt      lmet      ralt      rmet
 ;; The ` key (above Tab) is XX (does nothing) on every layer.
 ;; Pressing it uses up any active sticky key without typing anything, so
 ;; it is the "never mind" key for a sticky modifier or layer hit by mistake.
-;; (` and ~ are still available on the Numbers & Symbols layer and the Shifted Numbers & Symbols layer.)
+;; (` and ~ are still available on the NumbSym layer and the Shifted layer.)
 (deflayer base
 XX        1        2         3        4        5        6        7        8        9        0         -         =        _
 tab       q        w         e        r        t        y        u        i        o        p         esc       _        _
@@ -143,7 +143,7 @@ _     _     _     _     _     _
 )
 
 ;; MouseFN: mouse on the left hand. Right hand: function keys where the
-;; Numbers & Symbols layer has its digits (F1 on 1's key ... F10 on 0's key),
+;; NumbSym layer has its digits (F1 on 1's key ... F10 on 0's key),
 ;; plus F11 on [ and F12 on '. Enter is on ;, so c+v then ; (or m+, then ;)
 ;; is Enter. Hold the chord with one hand, use the keys with the other.
 (deflayer mousefn
