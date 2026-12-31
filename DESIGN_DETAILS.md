@@ -178,10 +178,8 @@ kanata doesn't have the bug, because its chords belong to physical keys whatever
 
 ## Room for expansion
 
-OldFinger covers the basics without using your thumbs, but everyone also needs a few keystrokes of their own: shortcuts for the apps they use, symbols for their language, macros for their work. If OldFinger works for you as a base, there is plenty of room to add your own.
+OldFinger covers the basics without using your thumbs, but everyone also needs a few keystrokes of their own: shortcuts for the apps they use, symbols for their language, macros for their work.
 
-**A few keystrokes: unused keycaps on a layer.** If you only have a few keystrokes of your own, add them to an existing layer. On the cheat sheet, look at the layers with colored keycaps. Every black keycap there is one that layer doesn't change, so you can give it a job of your own on that layer. Leave the gray keycaps alone, since they carry base-layer jobs such as Backspace, Esc and Space. Leave Tab and the Shift keys alone too, unless you put them on another keycap or chord first.
+The left hand of the Custom layer (`m`+`k`, `d`+`c` or `d`+`v`) is empty and ready for them, home row included. In kanata, fill in the blanks in `deflayer custom`; in Oryx, fill in the Custom layer.
 
-**Eight or more: the Custom layer.** Once you have more, put them on the Custom layer (`m`+`k`, `d`+`c` or `d`+`v`). Its whole left hand is free, home row included, so your most-used keystrokes can sit where your fingers rest. If that fills up, add another layer the same way: in kanata, one more `deflayer` and a few more lines in `defchordsv2`; in Oryx, one more layer and a few more combos.
-
-**Even more: keycaps outside the easy-reach zone.** If a new layer still isn't enough, also use the keycaps outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. OldFinger doesn't change the number row, the function-key row, the arrow keycaps, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those keycaps good spots for keystrokes of your own, especially ones you use very rarely, since they're harder to reach. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
+If you have many keystrokes of your own, most of them are probably ones you rarely use, so it's fine to put them on keycaps that are hard to reach, such as the number row or the function-key row.
