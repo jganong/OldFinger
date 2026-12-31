@@ -90,7 +90,7 @@ To start it at boot, create `/Library/LaunchDaemons/com.kanata.plist`, replacing
 sudo launchctl load /Library/LaunchDaemons/com.kanata.plist
 ```
 
-On a Mac, Meta is Cmd and Alt is Option. The Mouse & Media brightness keys (`;` and `'`) do nothing on a Mac.
+On a Mac, Meta is Cmd and Alt is Option. The Custom layer's brightness keys (`l` and `;`) and Print Screen (`'`) do nothing on a Mac.
 
 ## Windows
 

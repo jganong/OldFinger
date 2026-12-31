@@ -53,20 +53,21 @@ Each chord uses two or three keys of one hand (Shift skips the key in between). 
 |---|---|---|---|
 | Numbers & Symbols layer | `d` `f` | `j` `k` | home row |
 | Shifted Numbers & Symbols layer | `e` `r` | `u` `i` | the row above |
-| Mouse & Media layer | `c` `v`, `x` `c` | `m` `,` | the row below |
-| Arrows & Function Keys layer | `e` `f` | `j` `i` | the row above and the home row |
+| MouseFN layer | `c` `v`, `x` `c` | `m` `,` | the row below |
+| Cursor layer | `e` `f` | `j` `i` | the row above and the home row |
+| Custom layer | `d` `c`, `d` `v` | `m` `k` | the home row and the row below |
 | Ctrl | `s` `d` | `k` `l` | |
 | Shift | `s` `f` | `j` `l` | skips `d` / `k` |
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-Mouse & Media is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
+MouseFN is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`. Custom is `m`+`k` on the right hand; its left-hand mirror is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so both are accepted.
 
-Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which the layout's author finds more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand. For example, Ctrl+Shift+Left, which selects the word to the left of the cursor on Linux, can be typed with the hands taking turns: a right-hand chord, `k`+`l`, for Ctrl; a left-hand chord, `s`+`f`, for Shift; a right-hand chord, `j`+`i`, for Arrows & Function Keys; then `s` with the left hand for Left. It can also be typed with the left hand alone: `s`+`d` for Ctrl, `s`+`f` for Shift, `e`+`f` for Arrows & Function Keys, then `s`.
+Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which the layout's author finds more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand. For example, Ctrl+Shift+Left, which selects the word to the left of the cursor on Linux, can be typed with the hands taking turns: a right-hand chord, `k`+`l`, for Ctrl; a left-hand chord, `s`+`f`, for Shift; a right-hand chord, `j`+`i`, for Cursor; then `s` with the left hand for Left. It can also be typed with the left hand alone: `s`+`d` for Ctrl, `s`+`f` for Shift, `e`+`f` for Cursor, then `s`.
 
 | Try it | What happens |
 |---|---|
-| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
+| In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Cursor layer. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
 | On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
 
 ## Sticky keys, not toggles
@@ -87,7 +88,7 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 
 ## Layers
 
-A key that a layer doesn't list types what it types on the base layer. For example, on Mouse & Media, `;` is still Space, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
+A key that a layer doesn't list types what it types on the base layer. For example, on Cursor, `q` still types `q`, and on every layer the unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
 
 ### Numbers & Symbols (`d`+`f` or `j`+`k`)
 
@@ -103,31 +104,37 @@ Exactly the Numbers & Symbols layer with Shift held. That rule has no exceptions
 - Left hand: `~` on `a`, `|` on `s`, `{` on `d`, `}` on `f`, `_` on `g`; `+` on `h`.
 - `:` on `;` and `"` on `'`.
 
-### Mouse & Media (`c`+`v`, `x`+`c` or `m`+`,`)
+### MouseFN (`c`+`v`, `x`+`c` or `m`+`,`)
 
-- Navigation: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
-- Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
-- Media, on the right hand: Previous track on `h`, Next track on `j`, Play/Pause on `k`, Mute on `l`; Volume up on `o`, Volume down on `.`.
-- Screen brightness: up on `;`, down on `'`. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
-- Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
-  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted Numbers & Symbols (`e r`), then `j` ($, which is Shift+4).
-  - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
-
-### Arrows & Function Keys (`e`+`f` or `j`+`i`)
-
-- Left hand, arrows in an upside-down T, the same keycaps and directions as the mouse keys on Mouse & Media: `e` up, `s` left, `d` down, `f` right.
+- Left hand, mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
 - Right hand, function keys where Numbers & Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
 - Enter on `;`, so Enter is on the same key as Space, one chord away. See [Why Enter takes a chord](#why-enter-takes-a-chord).
 
-This follows the same "you already know it" pattern as Shifted Numbers & Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same keycap as its digit. For shifted function keys, tap Shift before the layer chord.
+Each function key is on the same keycap as its digit, the same "you already know it" pattern as Shifted Numbers & Symbols. For shifted function keys, tap Shift before the layer chord.
+
+### Cursor (`e`+`f` or `j`+`i`)
+
+- Left hand, arrows in an upside-down T, the same keycaps and directions as the mouse keys on MouseFN: `e` up, `s` left, `d` down, `f` right.
+- Right hand, on the home row: Home on `h`, End on `j`, PgUp on `k`, PgDn on `l`, Insert on `;`, Delete on `'`.
+
+The arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, so there is nothing new to learn.
+
+### Custom (`m`+`k`, `d`+`c` or `d`+`v`)
+
+- Right hand, on the home row: Volume up on `h`, Volume down on `j`, Mute on `k`, screen brightness up on `l` and down on `;`, Print Screen on `'`.
+- Left hand: free for keystrokes of your own. See [Room for expansion](#room-for-expansion).
+- Screen brightness is Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
+- Macs have no Print Screen key, so on macOS `'` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
+  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted Numbers & Symbols (`e r`), then `j` ($, which is Shift+4).
+  - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
 ## Why Enter takes a chord
 
-Everywhere else, the most common keystrokes get the easiest keycaps. Enter is the one deliberate exception. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. An earlier version put Enter on `'`, and it was easy to hit Enter when an apostrophe was meant. Now Enter is on `;` in the Arrows & Function Keys layer, so it takes a chord first and is hard to hit by accident, and `'` types an apostrophe again. A keyboard's own Enter key still works where there is one. The Moonlander has no key where Enter usually is, so on the Moonlander Enter is always `e`+`f`, then `;`.
+Everywhere else, the most common keystrokes get the easiest keycaps. Enter is the one deliberate exception. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. An earlier version put Enter on `'`, and it was easy to hit Enter when an apostrophe was meant. Now Enter is on `;` in the MouseFN layer, so it takes a chord first and is hard to hit by accident, and `'` types an apostrophe again. A keyboard's own Enter key still works where there is one. The Moonlander has no key where Enter usually is, so on the Moonlander Enter is always `c`+`v`, then `;`.
 
 ## Lights on the Moonlander
 
-The Moonlander's lights show which layer is on. When a layer turns on, only the keys that do something new on that layer light up, so the lit keys are the ones worth pressing. Each layer has its own color: green for Numbers & Symbols, red for Shifted Numbers & Symbols, magenta for Mouse & Media, and blue for Arrows & Function Keys. On the base layer the lights are off. The cheat sheet uses the same colors.
+The Moonlander's lights show which layer is on. When a layer turns on, only the keys that do something new on that layer light up, so the lit keys are the ones worth pressing. Each layer has its own color: green for Numbers & Symbols, red for Shifted Numbers & Symbols, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors.
 
 The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key. Lighting a few keys while a sticky modifier is on would be a good project for a QMK hacker. It would mean editing `rgb_matrix_indicators_user` in `keymap.c` to check `get_oneshot_mods()`, and building from the QMK source that Oryx downloads. On a laptop, kanata has no lights to work with, so a Linux hacker might want to add an on-screen indicator that shows which layer or sticky modifier is on, much like the Moonlander lights. kanata can report layer changes over its TCP server (the `--port` option), which would be a place to start.
 
@@ -175,6 +182,6 @@ OldFinger covers the basics without using your thumbs, but everyone also needs a
 
 **A few keystrokes: unused keycaps on a layer.** If you only have a few keystrokes of your own, add them to an existing layer. On the cheat sheet, look at the layers with colored keycaps. Every black keycap there is one that layer doesn't change, so you can give it a job of your own on that layer. Leave the gray keycaps alone, since they carry base-layer jobs such as Backspace, Esc and Space. Leave Tab and the Shift keys alone too, unless you put them on another keycap or chord first.
 
-**Eight or more: a new layer.** Once you have eight or more, give them a layer of their own, so they can sit on the home row. Adding a layer is easy. On the right hand, `m`+`k` isn't used by any chord yet. Its mirror on the left hand is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so define both, the way Mouse & Media accepts both `c`+`v` and `x`+`c`. In kanata that means one more `deflayer` and three more lines in `defchordsv2`; in Oryx, one more layer and three more combos.
+**Eight or more: the Custom layer.** Once you have more, put them on the Custom layer (`m`+`k`, `d`+`c` or `d`+`v`). Its whole left hand is free, home row included, so your most-used keystrokes can sit where your fingers rest. If that fills up, add another layer the same way: in kanata, one more `deflayer` and a few more lines in `defchordsv2`; in Oryx, one more layer and a few more combos.
 
-**Even more: keycaps outside the easy-reach zone.** If a new layer still isn't enough, also use the keycaps outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. OldFinger doesn't change the number row, the function-key row, the arrow keycaps, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those keycaps prime spots for keystrokes of your own. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
+**Even more: keycaps outside the easy-reach zone.** If a new layer still isn't enough, also use the keycaps outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. OldFinger doesn't change the number row, the function-key row, the arrow keycaps, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those keycaps good spots for keystrokes of your own, especially ones you use very rarely, since they're harder to reach. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
