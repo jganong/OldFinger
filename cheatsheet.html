@@ -9,7 +9,7 @@
 /* VOICE everyday reference card, calm and legible for older eyes
    IDEA the printed legend card that comes in a keyboard's box: real keycaps, one colour per layer
    PICTURE the keyboards themselves, drawn as keycaps, one per layer, with what each key types
-   COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green Numbers & Symbols, red Shifted Numbers & Symbols, magenta Mouse & Function Keys, blue Arrows & Navigation, yellow Media
+   COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green Numbers & Symbols, red Shifted Numbers & Symbols, magenta MouseFN, blue Cursor, yellow Custom
    TYPE Atkinson Hyperlegible (designed for low vision) for everything
    LAYOUT title and rules across the top, chords beside the base keyboard; five layer keyboards below; one landscape page in print */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#16181b,#eceae5);--mute:light-dark(#6b6e74,#9a9da3);--cap:light-dark(#f2efe9,#24272c);--edge:light-dark(#d6d1c7,#3a3e45);--blank:light-dark(#faf9f6,#1b1d21);--num:light-dark(#17824f,#5fd39a);--sym:light-dark(#c62828,#ff7b6e);--ext:light-dark(#a3238f,#f08ad9);--arr:light-dark(#1f5fbf,#7fb0ff);--med:light-dark(#9a7400,#f2cf4a);--base:light-dark(#16181b,#eceae5)}
@@ -128,9 +128,9 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
   <div class="layers">
     <section><h2><span class="sw" style="--c:var(--num)"></span>Numbers &amp; Symbols <small>tap <b>d f</b> or <b>j k</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-num"></div></div></section>
     <section><h2><span class="sw" style="--c:var(--sym)"></span>Shifted Numbers &amp; Symbols <small>tap <b>e r</b> or <b>u i</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--ext)"></span>Mouse &amp; Function Keys <small>tap <b>c v</b>, <b>x c</b> or <b>m ,</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--arr)"></span>Arrows &amp; Navigation <small>tap <b>e f</b> or <b>j i</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--med)"></span>Media <small>tap <b>m k</b>, <b>d c</b> or <b>d v</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-med"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--ext)"></span>MouseFN <small>tap <b>c v</b>, <b>x c</b> or <b>m ,</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--arr)"></span>Cursor <small>tap <b>e f</b> or <b>j i</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--med)"></span>Custom <small>tap <b>m k</b>, <b>d c</b> or <b>d v</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-med"></div></div></section>
   </div>
 </div>
 <footer class="band">OldFinger keyboard layout for kanata and the ZSA Moonlander. Instructions and kanata file: <a href="https://github.com/jganong/OldFinger">github.com/jganong/OldFinger</a>. Moonlander layout: <a href="https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0">configure.zsa.io/moonlander/layouts/70Qwy</a>.</footer>
