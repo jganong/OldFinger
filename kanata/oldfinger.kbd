@@ -27,7 +27,7 @@
 
 (defcfg
   process-unmapped-keys yes
-  concurrent-tap-hold yes
+  concurrent-tap-hold yes  ;; required by defchordsv2 (the chords); OldFinger uses no tap-hold keys
 
   ;; ZSA Moonlander users: this same layout is built into the Moonlander's
   ;; own firmware, configured in ZSA Oryx:
