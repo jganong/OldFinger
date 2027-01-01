@@ -162,15 +162,15 @@ If you build OldFinger on another QMK keyboard, the Num Lock macro should work t
 
 ## Timing
 
-These are the kanata settings. On the Moonlander, sticky keys don't time out: they stay on until the next key press, or until you tap Clear Pending.
-
-With kanata, a sticky key lapses if you wait too long. For example, tap `s`+`f`, wait two seconds, then tap `a`: you get a plain `a`.
+With kanata, a sticky key lapses if you wait too long. For example, tap `s`+`f`, wait two seconds, then tap `a`: you get a plain `a`. These are the kanata settings:
 
 | Setting | Value |
 |---|---|
 | Sticky modifier timeout | 1000 ms |
 | Sticky layer timeout | 1500 ms |
 | Chord window | 50 ms |
+
+On the Moonlander, sticky keys don't time out: they stay on until the next keystroke, or until you tap Clear Pending.
 
 ## Known bug: chords after a layer chord on the Moonlander
 
