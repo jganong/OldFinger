@@ -45,12 +45,12 @@
 )
 
 ;; ------------------------------------------------------------
-;; Timing (milliseconds) -- the values you are most likely to tune
+;; Timing (milliseconds)
 ;; ------------------------------------------------------------
 (defvar
   ;; In a stack like Meta, Shift, 4 (Cmd+Shift+4), press each part within
   ;; this time of the one before: each new sticky key restarts the timer
-  ;; for the whole stack. If you're often too slow, raise it.
+  ;; for the whole stack.
   sticky-mod-ms    1000  ;; sticky Shift/Ctrl/Alt/Meta expire after this
   sticky-layer-ms  1500  ;; sticky layers expire after this
   chord-ms         50    ;; keys of a chord must be pressed within this

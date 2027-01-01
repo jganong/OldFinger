@@ -167,11 +167,11 @@ These are the kanata settings. On the Moonlander, sticky keys don't time out: th
 
 With kanata, a sticky key lapses if you wait too long. For example, tap `s`+`f`, wait two seconds, then tap `a`: you get a plain `a`.
 
-| Setting | Value | Notes |
-|---|---|---|
-| Sticky modifier timeout | 1000 ms | a forgotten Ctrl can fire a shortcut, so keep it short |
-| Sticky layer timeout | 1500 ms | a forgotten layer only types a wrong character |
-| Chord window | 50 ms | longer catches more accidental chords in fast typing (`er` in "there") |
+| Setting | Value |
+|---|---|
+| Sticky modifier timeout | 1000 ms |
+| Sticky layer timeout | 1500 ms |
+| Chord window | 50 ms |
 
 ## Known bug: chords after a layer chord on the Moonlander
 
