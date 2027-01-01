@@ -33,7 +33,7 @@
   ;; own firmware, configured in ZSA Oryx:
   ;;   https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0
   ;; The Moonlander is excluded here so kanata doesn't remap its keys a
-  ;; second time. (This file hasn't been tested on Windows.)
+  ;; second time. (This file hasn't been tested on Microsoft Windows.)
   linux-dev-names-exclude (
      "ZSA Technology Labs Moonlander Mark I"
   )
