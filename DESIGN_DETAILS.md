@@ -19,6 +19,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 - **Mirror image:** the same chord on the other hand. For example, `s`+`f` and `j`+`l` are both Shift. See [Chords](#chords).
 - **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super or Command).
 - **One-shot:** the name for a sticky key in the kanata and Oryx docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+- **QMK:** the open-source firmware that runs on the Moonlander. Oryx turns your layout into QMK source code, which you can download from the Oryx page and then edit by hand for things Oryx doesn't offer. This is entirely optional, and I have never tried it.
 - **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. A single chord can be held instead, to keep it on for several keystrokes. See [Sticky keys](#sticky-keys).
 
 ## Design rules
@@ -164,7 +165,7 @@ kanata doesn't have the bug, because its chords belong to physical keys whatever
 
 **Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, `j`+`l` then `d`+`f` then `j` types `$`. This is the order the README teaches in [Holding keys down](README.md#holding-keys-down).
 
-**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the NumbSym layer, `d` and `f` pressed together would turn NumbSym on again instead of typing `[]`.
+**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes [QMK](#glossary) match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the NumbSym layer, `d` and `f` pressed together would turn NumbSym on again instead of typing `[]`.
 
 ## Room for expansion
 
