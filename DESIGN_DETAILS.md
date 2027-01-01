@@ -94,9 +94,9 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 
 ## Optional: sticky Ctrl below Shift
 
-Some keyboards have a Ctrl keycap directly below each Shift key. On others that's true only on the left or only on the right, or on neither: ThinkPads and Macs put Fn in the bottom-left corner, many laptops have no right Ctrl, and a keyboard such as the ZSA Voyager has no row below Shift at all. Where a keyboard is laid out this way, Ctrl below Shift is handy for a one-pinky Ctrl+Shift, so the kanata version makes those keys sticky Ctrl. Because it can't be universal, it's optional: Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
+Some keyboards have a Ctrl keycap directly below each Shift key. On others that's true only on the left or only on the right, or on neither. Where a keyboard is laid out this way, Ctrl below Shift is handy for a pinky smash, so the kanata version makes those keys sticky Ctrl. Because it can't be universal, it's optional: Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
 
-For the one-pinky Ctrl+Shift, press both keys at once with the side of one pinky. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. With the right pinky that's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand.
+For a pinky smash, press Ctrl and Shift at once with the side of one pinky. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. With the right pinky that's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand.
 
 **Choosing the keys in kanata.** By default kanata makes left Ctrl and right Ctrl sticky. To use different keys, open `oldfinger.kbd`, find the comment marked `ADAPT TO YOUR KEYBOARD`, and replace `lctl` and `rctl` on the last line of `defsrc` with other key names, such as `rght` for the Right arrow.
 
