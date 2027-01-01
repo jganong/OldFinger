@@ -57,13 +57,13 @@ Each chord uses two or three keycaps of one hand (Shift skips the keycap in betw
 | Shifted layer | `e` `r` | `u` `i` | the row above |
 | MouseFN layer | `c` `v`, `x` `c` | `m` `,` | the row below |
 | Cursor layer | `e` `f` | `j` `i` | the row above and the home row |
-| Custom layer | `d` `c`, `d` `v` | `m` `k` | the home row and the row below |
+| Custom layer | `d` `v`, `d` `c` | `m` `k` | the home row and the row below |
 | Ctrl | `s` `d` | `k` `l` | |
 | Shift | `s` `f` | `j` `l` | skips `d` / `k` |
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-Two left-hand chords use a keycap from the row below the home row, and that row lines up differently on different keyboards. On columnar keyboards like the Moonlander, each keycap sits straight below the one above it. On staggered laptop keyboards, the bottom row is shifted sideways, so the keycap that feels like it's under a home-row keycap can be the one next to it. So both kanata and the Moonlander accept two versions of each of these chords:
+Two left-hand chords use keycaps from the row below the home row, and that row lines up differently on different keyboards. On columnar keyboards like the Moonlander, each keycap sits straight below the one above it. On staggered laptop keyboards, the bottom row is shifted sideways, so the keycap that feels like it's under a home-row keycap can be the one next to it. So both kanata and the Moonlander accept two versions of each of these chords:
 
 - **MouseFN**, the two keycaps under `d` and `f`: `c`+`v` on a columnar keyboard, or `x`+`c` on a staggered one.
 - **Custom**, `d` and the keycap under `f`: `d`+`v` on a columnar keyboard, or `d`+`c` on a staggered one.
@@ -85,7 +85,7 @@ Tapping the same sticky modifier twice is harmless. For sticky layers on the Moo
 
 ## Optional: sticky Ctrl below Shift
 
-Some keyboards have a Ctrl keycap directly below each Shift keycap. On others that's true only on the left or only on the right, or on neither. Where a keyboard is laid out this way, Ctrl below Shift is handy for a pinky smash, so the kanata version makes those keys sticky Ctrl. Because it can't be universal, it's optional: Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
+Some keyboards have a Ctrl keycap directly below each Shift keycap. On others that's true only on the left or only on the right, or on neither. Where a keyboard is laid out this way, Ctrl below Shift is handy for a pinky smash, so the kanata version makes those keycaps sticky Ctrl. Because it can't be universal, it's optional: Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keycaps.
 
 For a pinky smash, press Ctrl and Shift at once with the side of one pinky. Both are sticky, so a quick press is enough, and the next keystroke gets Ctrl+Shift. With the right pinky that's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand.
 
