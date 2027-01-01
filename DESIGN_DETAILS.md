@@ -160,7 +160,7 @@ Everywhere else, the most common keystrokes get the easiest keycaps. Enter is th
 
 The Moonlander's lights show which layer is on. When a layer turns on, only the keys that do something new on that layer light up, so the lit keys are the ones worth pressing. Each layer has its own color: green for NumbSym, red for Shifted, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors.
 
-The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key. Lighting a few keys while a sticky modifier is on would be a good project for a QMK hacker. It would mean editing `rgb_matrix_indicators_user` in `keymap.c` to check `get_oneshot_mods()`, and building from the QMK source that Oryx downloads. On a laptop, kanata has no lights to work with, so a Linux hacker might want to add an on-screen indicator that shows which layer or sticky modifier is on, much like the Moonlander lights. kanata can report layer changes over its TCP server (the `--port` option), which would be a place to start.
+The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key.
 
 ## The Clear Pending key
 
