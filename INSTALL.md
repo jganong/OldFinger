@@ -26,14 +26,14 @@ NixOS has a kanata module, which also sets up the permissions kanata needs.
    ```nix
    services.kanata = {
      enable = true;
-     keyboards.oldfinger.configFile = ./oldfinger.kbd;
+     keyboards.internal-laptop.configFile = ./oldfinger.kbd;
    };
    ```
-3. Run `sudo nixos-rebuild switch`. The service is called `kanata-oldfinger`: `systemctl status kanata-oldfinger` shows whether it's running, `journalctl -u kanata-oldfinger` shows its messages, and `sudo systemctl restart kanata-oldfinger` restarts it.
+3. Run `sudo nixos-rebuild switch`. The service is named after the keyboard in the config, so it's called `kanata-internal-laptop`: `systemctl status kanata-internal-laptop` shows whether it's running, `journalctl -u kanata-internal-laptop` shows its messages, and `sudo systemctl restart kanata-internal-laptop` restarts it.
 
 With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
 
-**Author's note: how I rebuild.** My `oldfinger` folder is its own git repo inside my `~/nixos` folder. It's listed in the nixos repo's `.gitignore`, so the two folders stay two separate repos, one for NixOS and one for OldFinger. My NixOS flake reads OldFinger from GitHub, not from that folder, and my keyboard is named `internal-laptop`, so my service is `kanata-internal-laptop`. So after pushing an OldFinger change to GitHub, I run:
+**Author's note: how I rebuild.** My `oldfinger` folder is its own git repo inside my `~/nixos` folder. It's listed in the nixos repo's `.gitignore`, so the two folders stay two separate repos, one for NixOS and one for OldFinger. My NixOS flake reads OldFinger from GitHub, not from that folder. So after pushing an OldFinger change to GitHub, I run:
 
 ```bash
 cd ~/nixos
@@ -41,8 +41,6 @@ git pull
 nix flake update oldfinger
 sudo nixos-rebuild switch --flake .#nixos
 ```
-
-To restart kanata without rebuilding, I run `sudo systemctl restart kanata-internal-laptop`.
 
 ## macOS
 
@@ -96,7 +94,7 @@ On a Mac, Meta is Cmd and Alt is Option. The Custom layer's brightness keys (`l`
 
 ## If something goes wrong
 
-- **Keyboard stuck or behaving oddly:** hold Left Ctrl and Space, then press Esc. That stops kanata and gives you your normal keyboard back. On NixOS, start it again with `sudo systemctl restart kanata-oldfinger`.
+- **Keyboard stuck or behaving oddly:** hold Left Ctrl and Space, then press Esc. That stops kanata and gives you your normal keyboard back. On NixOS, start it again with `sudo systemctl restart kanata-internal-laptop`.
 - **Nothing changes:** check that kanata is running.
 - **kanata won't start, or you edited the file:** check that kanata accepts the layout file. The published file has been checked many times, so this mostly matters after your own changes:
   ```bash
