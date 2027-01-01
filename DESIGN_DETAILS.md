@@ -94,7 +94,7 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 
 ## Optional: sticky Ctrl below Shift
 
-Some keyboards have a Ctrl keycap directly below each Shift key. On others that's true only on the left or only on the right, or on neither. Where a keyboard is laid out this way, Ctrl below Shift is handy for a pinky smash, so the kanata version makes those keys sticky Ctrl. Because it can't be universal, it's optional: Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
+Some keyboards have a Ctrl keycap directly below each Shift keycap. On others that's true only on the left or only on the right, or on neither. Where a keyboard is laid out this way, Ctrl below Shift is handy for a pinky smash, so the kanata version makes those keys sticky Ctrl. Because it can't be universal, it's optional: Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
 
 For a pinky smash, press Ctrl and Shift at once with the side of one pinky. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. With the right pinky that's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand.
 
