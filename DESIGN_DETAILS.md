@@ -2,7 +2,7 @@
 
 My goals for OldFinger are comfort, accuracy, less tension in my hands, less to keep track of in my head, and every keystroke I need within the [easy-reach zone](#glossary). Speed comes second to all of them.
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS and Windows, see [INSTALL.md](INSTALL.md).
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the differences noted in [Timing](#timing) and [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS and Windows, see [INSTALL.md](INSTALL.md).
 
 ## Glossary
 
@@ -10,7 +10,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 - **Chord:** two or three keycaps of one hand tapped at the same moment, written with plus signs, like `d`+`f`. The keycaps can go down in any order within about 50 ms. Oryx and QMK call it a *combo*. See [Chords](#chords).
 - **Clear Pending:** the `` ` `` keycap above Tab. It cancels any sticky modifier or layer that is waiting, and types nothing. See [The Clear Pending key](#the-clear-pending-key).
 - **Combo:** the name for a chord in the Oryx and QMK docs. A combo works almost exactly like a chord here. The differences are in details, such as what happens when you tap the same layer chord twice, or tap another chord after a layer chord. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
-- **Easy-reach zone:** the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. See [The shared-keys rule](#the-shared-keys-rule).
+- **Easy-reach zone:** the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift.
 - **Keycap:** a physical key you press, named by the label printed on it on a standard US keyboard.
 - **Keystroke:** what is sent to the computer when you press a keycap.
 - **Layer:** a set of new keystrokes for some keycaps, turned on by a chord. Keycaps that a layer doesn't change keep their base-layer keystrokes. See [Layers](#layers).
@@ -24,7 +24,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 These rules serve the goals above.
 
 1. **No thumbs needed.** The thumbs are the problem joint, so nothing requires them.
-2. **No holding.** Every modifier and layer, chord or key, is sticky (a "one-shot"): tap it, release, press the next key. It lasts for one key press, or for as long as you hold it.
+2. **No holding.** Every modifier and layer, chord or key, is sticky (a "one-shot"): tap it, release, press the next keycap. It lasts for one keystroke, or for as long as you hold it.
 3. **No pinky stretches.** Backspace, Space, Enter and Esc are all reachable without the pinky leaving its home position by more than one key.
 4. **Everything within one row of the home row.** Modifiers and layers come from chords on the home row or the row just above or below it.
 5. **Same habits on every keyboard.** See the shared-keys rule below.
@@ -47,7 +47,7 @@ Everything not listed types what is printed on it.
 
 ## Chords
 
-Each chord uses two or three keys of one hand (Shift skips the key in between). Chords are order-independent.
+Each chord uses two or three keycaps of one hand (Shift skips the key in between). Chords are order-independent.
 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
@@ -61,9 +61,9 @@ Each chord uses two or three keys of one hand (Shift skips the key in between). 
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-MouseFN is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`. Custom is `m`+`k` on the right hand; its left-hand mirror is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so both are accepted.
+MouseFN is the two keycaps under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`. Custom is `m`+`k` on the right hand; its left-hand mirror is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so both are accepted.
 
-Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which the layout's author finds more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand.
+Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which I find more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand.
 
 | Try it | What happens |
 |---|---|
@@ -104,7 +104,7 @@ One principle shaped the layout over and over: wherever possible, something you 
 
 ## Layers
 
-A key that a layer doesn't list types what it types on the base layer. For example, on Cursor, `q` still types `q`, and on every layer the unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
+A keycap that a layer doesn't list types what it types on the base layer. For example, on Cursor, `q` still types `q`, and on every layer the unlisted letters type themselves.
 
 ### NumbSym (`d`+`f` or `j`+`k`)
 
@@ -165,7 +165,7 @@ If you build OldFinger on another QMK keyboard, the Num Lock macro should work t
 
 These are the kanata settings. On the Moonlander, sticky keys don't time out: they stay on until the next key press, or until you tap Clear Pending.
 
-With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, wait two seconds, then tap `a`: you get a plain `a`. If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/oldfinger.kbd`.
+With kanata, a sticky key lapses if you wait too long. For example, tap `s`+`f`, wait two seconds, then tap `a`: you get a plain `a`. If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/oldfinger.kbd`.
 
 | Setting | Value | Notes |
 |---|---|---|
