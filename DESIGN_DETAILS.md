@@ -132,7 +132,7 @@ For shifted function keys, tap Shift before the layer chord.
 - Left hand, arrows in an upside-down T, the same keycaps and directions as the mouse keys on MouseFN: `e` up, `s` left, `d` down, `f` right.
 - Right hand, on the home row: Home on `h`, End on `j`, PgUp on `k`, PgDn on `l`, Insert on `;`, Delete on `'`.
 
-### Custom (`m`+`k`, `d`+`c` or `d`+`v`)
+### Custom (`m`+`k`, `d`+`v` or `d`+`c`)
 
 - Right hand, on the home row: Volume up on `h`, Volume down on `j`, Mute on `k`, screen brightness up on `l` and down on `;`, Print Screen on `'`.
 - Left hand: free for keystrokes of your own. See [Room for expansion](#room-for-expansion).
@@ -145,7 +145,7 @@ Everywhere else, the most common keystrokes get the easiest keycaps. Enter is th
 
 ## Lights on the Moonlander
 
-The Moonlander's lights show which layer is on. When a layer turns on, only the keycaps that do something new on that layer light up, so the lit keycaps are the ones worth pressing. Each layer has its own color: green for NumbSym, red for Shifted, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors. The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key.
+The Moonlander's lights show which layer is on. When a layer turns on, only the keycaps that do something new on that layer light up, so the lit keycaps are the ones worth pressing. Each layer has its own color: green for NumbSym, red for Shifted, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors. The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for the final keycap that finishes the keystroke.
 
 ## The Clear Pending key
 
@@ -173,7 +173,7 @@ kanata doesn't have the bug, because its chords belong to physical keycaps whate
 
 OldFinger covers the basics without using your thumbs, but everyone also needs a few keystrokes of their own: shortcuts for the apps they use, symbols for their language, macros for their work.
 
-The left hand of the Custom layer (`m`+`k`, `d`+`c` or `d`+`v`) is empty and ready for them, home row included. In kanata, fill in the blanks in `deflayer custom`; in Oryx, fill in the Custom layer.
+The left hand of the Custom layer (`m`+`k`, `d`+`v` or `d`+`c`) is empty and ready for them, home row included. In kanata, fill in the blanks in `deflayer custom`; in Oryx, fill in the Custom layer.
 
 If you have many keystrokes of your own, most of them are probably ones you rarely use, so it's fine to put them on keycaps that are hard to reach, such as the number row or the function-key row.
 
