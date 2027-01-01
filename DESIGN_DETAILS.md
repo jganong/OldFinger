@@ -19,7 +19,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 - **Mirror image:** the same chord on the other hand. For example, `s`+`f` and `j`+`l` are both Shift. See [Chords](#chords).
 - **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super, Windows or Command).
 - **One-shot:** the name for a sticky key in the kanata, Oryx and QMK docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
-- **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. Hold it instead to keep it on for several keystrokes. See [Sticky keys, not toggles](#sticky-keys-not-toggles).
+- **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. Hold it instead to keep it on for several keystrokes. See [Sticky keys](#sticky-keys).
 
 ## Goals
 
@@ -78,7 +78,7 @@ With home row mods, a home row key types its letter when tapped and acts as a mo
 
 Home row mods also worked well at first, but as I got faster I ran into timing problems: a letter held a little too long became a modifier I didn't mean. Those surprise modifiers made me tense, which is the opposite of what I want from a keyboard. OldFinger's chords haven't given me timing problems.
 
-## Sticky keys, not toggles
+## Sticky keys
 
 Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key. The cost is that the stack lasts for one key, so repeating Shift+Alt+key means chording the whole sequence again.
 
