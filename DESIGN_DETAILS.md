@@ -100,6 +100,16 @@ Where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift: pr
 
 **Choosing the keys in kanata.** By default kanata makes left Ctrl and right Ctrl sticky. To use different keys, open `oldfinger.kbd`, find the comment marked `ADAPT TO YOUR KEYBOARD`, and replace `lctl` and `rctl` on the last line of `defsrc` with other key names, such as `rght` for the Right arrow.
 
+## If you know this, you know that
+
+One principle shaped the layout over and over: wherever possible, something you already know tells you where the next thing is, so there is less to memorize.
+
+- **Number pad.** If you know the number pad on a computer keyboard, you know where the digits are on NumbSym: `7 8 9` on top, `1 2 3` on the bottom.
+- **Mirror images.** If you know a chord on one hand, you know its mirror image on the other, which does the same thing.
+- **Shifted digits.** If you know the symbols above the digits on the number row, you know them on the Shifted layer: each one is on the same keycap as its digit, so `$` is where `4` is.
+- **Function keys.** If you know where a digit is on NumbSym, you know where its function key is on MouseFN: F5 is where `5` is.
+- **Mouse and cursor.** If you know the mouse keys on MouseFN, you know the arrow keys on Cursor: both are on `e s d f`, in the same directions.
+
 ## Layers
 
 A key that a layer doesn't list types what it types on the base layer. For example, on Cursor, `q` still types `q`, and on every layer the unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
