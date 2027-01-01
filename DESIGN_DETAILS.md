@@ -2,9 +2,7 @@
 
 My goals for OldFinger are comfort, accuracy, less tension in my hands, less to keep track of in my head, and every keystroke I need within the [easy-reach zone](#glossary). Speed comes second to all of them.
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear Pending work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
-
-**Names differ between the tools.** On the Moonlander (in ZSA's Oryx configurator and in QMK), chords are called *combos* and sticky keys are called *one-shot* keys. kanata calls them chords and one-shots. This document mostly says chords and sticky keys.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS and Windows, see [INSTALL.md](INSTALL.md).
 
 ## Glossary
 
@@ -33,7 +31,7 @@ These rules serve the goals above.
 
 ## The shared-keys rule
 
-The layout lives in the **easy-reach zone**: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keys. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
+The layout lives in the [easy-reach zone](#glossary). One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keys. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
 ## Base layer
 
@@ -49,7 +47,7 @@ Everything not listed types what is printed on it.
 
 ## Chords
 
-Each chord uses two or three keys of one hand (Shift skips the key in between). Chords are order-independent: the keys just have to go down within about 50 ms of each other.
+Each chord uses two or three keys of one hand (Shift skips the key in between). Chords are order-independent.
 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
@@ -65,7 +63,7 @@ Each chord uses two or three keys of one hand (Shift skips the key in between). 
 
 MouseFN is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`. Custom is `m`+`k` on the right hand; its left-hand mirror is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so both are accepted.
 
-Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which the layout's author finds more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand. For example, Ctrl+Shift+Left, which selects the word to the left of the cursor on Linux, can be typed with the hands taking turns: a right-hand chord, `k`+`l`, for Ctrl; a left-hand chord, `s`+`f`, for Shift; a right-hand chord, `j`+`i`, for Cursor; then `s` with the left hand for Left. It can also be typed with the left hand alone: `s`+`d` for Ctrl, `s`+`f` for Shift, `e`+`f` for Cursor, then `s`.
+Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which the layout's author finds more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand.
 
 | Try it | What happens |
 |---|---|
@@ -82,7 +80,7 @@ Home row mods also worked well at first, but as I got faster I ran into timing p
 
 Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key. The cost is that the stack lasts for one key, so repeating Shift+Alt+key means chording the whole sequence again.
 
-Tapping the same sticky modifier twice is harmless: it stays on for one key, just as with one tap. On the Moonlander that isn't true of layers; see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+Tapping the same sticky modifier twice is harmless. For sticky layers on the Moonlander, see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 
 **Holding instead of repeating.** If your fingers stretch far enough, you can hold a modifier and a layer chord down at the same time and tap several keycaps, instead of tapping the whole sequence again for each keystroke. This mostly defeats the purpose of OldFinger, which is to avoid holding keys down, so whether it's worth it is up to you.
 
@@ -122,7 +120,7 @@ A key that a layer doesn't list types what it types on the base layer. For examp
 
 ### Shifted (`e`+`r` or `u`+`i`)
 
-Exactly the NumbSym layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
+Exactly the NumbSym layer with Shift held.
 
 - Right hand: `& * ( )` on `u i o p`, `$ % ^` on `j k l`, `! @ #` on `m , .`.
 - Left hand: `~` on `a`, `|` on `s`, `{` on `d`, `}` on `f`, `_` on `g`; `+` on `h`.
@@ -134,14 +132,12 @@ Exactly the NumbSym layer with Shift held. That rule has no exceptions, which is
 - Right hand, function keys where NumbSym has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
 - Enter on `;`, so Enter is on the same key as Space, one chord away. See [Why Enter takes a chord](#why-enter-takes-a-chord).
 
-Each function key is on the same keycap as its digit, the same "you already know it" pattern as the Shifted layer. For shifted function keys, tap Shift before the layer chord.
+For shifted function keys, tap Shift before the layer chord.
 
 ### Cursor (`e`+`f` or `j`+`i`)
 
 - Left hand, arrows in an upside-down T, the same keycaps and directions as the mouse keys on MouseFN: `e` up, `s` left, `d` down, `f` right.
 - Right hand, on the home row: Home on `h`, End on `j`, PgUp on `k`, PgDn on `l`, Insert on `;`, Delete on `'`.
-
-The arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, so there is nothing new to learn.
 
 ### Custom (`m`+`k`, `d`+`c` or `d`+`v`)
 
