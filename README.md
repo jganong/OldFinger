@@ -169,7 +169,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Cursor layer too, on
 
 **Gripe:** Media keycaps move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
-**Solution:** I put my media keys on the Custom layer, on my right hand's home row. The left hand is free, so you can add your own keys there. I've tested them on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
+**Solution:** I put my media keys on the right hand's home row of the Custom layer, and left its left hand free for your own keystrokes. I've tested the media keys on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
 
 | Try it | Keystroke sent |
 |---|---|
