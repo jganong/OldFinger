@@ -15,7 +15,7 @@ I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without usi
 There are two versions of OldFinger. Which one you use depends on your keyboard:
 
 - **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [OldFinger layout in Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer: just plug it in. That means it can also work where kanata can't: on computers whose software is locked down, such as Chromebooks and work or library computers.
-- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keyboard. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
+- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keyboard. To set it up, follow [KANATA-INSTALL.md](KANATA-INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
 
 I use the Moonlander when I have it with me, and kanata on every other keyboard.
 
