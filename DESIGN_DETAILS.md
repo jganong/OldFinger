@@ -160,7 +160,7 @@ On the Moonlander, a chord typed after a layer chord fails if its keycaps mean s
 
 kanata doesn't have the bug, because its chords belong to physical keycaps whatever layer is on.
 
-**Cause.** The Moonlander matches a combo by what the keycaps type on the active layer, not by which physical keycaps are pressed. On the NumbSym layer the `d` and `f` keycaps type `[` and `]`, so the `d`+`f` combo no longer matches.
+**Cause.** The Moonlander matches a chord by what the keycaps type on the active layer, not by which physical keycaps are pressed. On the NumbSym layer the `d` and `f` keycaps type `[` and `]`, so the `d`+`f` chord no longer matches.
 
 **Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, `j`+`l` then `d`+`f` then `j` types `$`. This is the order the README teaches in [Holding keys down](README.md#holding-keys-down).
 
