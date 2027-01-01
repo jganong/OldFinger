@@ -96,7 +96,7 @@ When each keystroke needs a sequence of chords, the bullet-proof way is to tap t
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the NumbSym layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear Pending, then `j`. | Clear Pending cancels Ctrl, so you get a plain `j`. |
 
-## Numbers & Symbols
+## NumbSym
 
 **Gripe:** Even after 50 years of typing, I still can't reliably hit the keycaps on the number row.
 
