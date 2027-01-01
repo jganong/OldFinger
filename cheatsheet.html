@@ -11,7 +11,7 @@
    PICTURE the keyboards themselves, drawn as keycaps, one per layer, with what each key types
    COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green NumbSym, red Shifted, magenta MouseFN, blue Cursor, yellow Custom
    TYPE Atkinson Hyperlegible (designed for low vision) for everything
-   LAYOUT title and rules across the top, chords beside the base keyboard; five layer keyboards below; one landscape page in print */
+   LAYOUT title and rules across the top, modifier chords drawn as small keyboards beside the base keyboard; five layer keyboards below; one landscape page in print */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#16181b,#eceae5);--mute:light-dark(#6b6e74,#9a9da3);--cap:light-dark(#f2efe9,#24272c);--edge:light-dark(#d6d1c7,#3a3e45);--blank:light-dark(#faf9f6,#1b1d21);--num:light-dark(#17824f,#5fd39a);--sym:light-dark(#c62828,#ff7b6e);--ext:light-dark(#a3238f,#f08ad9);--arr:light-dark(#1f5fbf,#7fb0ff);--med:light-dark(#9a7400,#f2cf4a);--base:light-dark(#16181b,#eceae5)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -51,6 +51,10 @@ h2 small b{color:var(--ink)}
 .k.clear{font-size:11px;padding-left:1px;padding-right:1px}
 .gap{flex:var(--w) var(--w) 0}
 .chords{border:1px solid var(--edge);border-radius:12px;padding:16px 18px}
+.modkbs{display:grid;gap:10px}.modkbs figure{margin:0}.modkbs figcaption{font-size:16px;margin:0 0 3px}.modkbs figcaption b{font-weight:700}.modkbs figcaption small{color:var(--mute);font-size:14px;margin-left:6px}
+.modkbs svg{display:block;width:100%;height:auto}.modkbs .cf{fill:var(--cap);stroke:var(--edge)}.modkbs .cl{font-size:13px;font-weight:700;fill:var(--mute)}
+.modkbs .on{fill:#8a8d92;stroke:#5f6267}.modkbs .onl{font-size:13px;font-weight:700;fill:#fff;stroke:#8a8d92;stroke-width:4;paint-order:stroke;stroke-linejoin:round}
+.modkbs .ln{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}.modkbs .dt{fill:var(--ink)}
 .chordnote{margin:0 0 12px;font-size:15px}
 .chords th{vertical-align:bottom}
 .chords thead th:last-child{white-space:normal}
@@ -117,11 +121,8 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
     </section>
     <section class="chords">
       <h2>Modifier Chords</h2>
-      <p class="chordnote">The usual modifier keys still work. These chords are additional ways to reach them easily.</p>
-      <table>
-        <thead><tr><th>To Get</th><th>On the left hand,<br>tap these keys at the same moment</th><th class="either"><b>or</b></th><th>On the right hand,<br>tap these keys at the same moment</th></tr></thead>
-        <tbody id="chords"></tbody>
-      </table>
+      <p class="chordnote">The usual modifier keys still work. These chords are additional ways to reach them easily: tap the joined keycaps at the same moment, with either hand.</p>
+      <div class="modkbs" id="chords"></div>
     </section>
   </div>
 
@@ -130,7 +131,7 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
     <section><h2><span class="sw" style="--c:var(--sym)"></span>Shifted <small>tap <b>e r</b> or <b>u i</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
     <section><h2><span class="sw" style="--c:var(--ext)"></span>MouseFN <small>tap <b>c v</b>, <b>x c</b> or <b>m ,</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
     <section><h2><span class="sw" style="--c:var(--arr)"></span>Cursor <small>tap <b>e f</b> or <b>j i</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--med)"></span>Custom <small>tap <b>m k</b>, <b>d c</b> or <b>d v</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-med"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--med)"></span>Custom <small>tap <b>m k</b>, <b>d v</b> or <b>d c</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-med"></div></div></section>
   </div>
 </div>
 <footer class="band">OldFinger keyboard layout for kanata and the ZSA Moonlander. Instructions and kanata file: <a href="https://github.com/jganong/OldFinger">github.com/jganong/OldFinger</a>. Moonlander layout: <a href="https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0">configure.zsa.io/moonlander/layouts/70Qwy</a>.</footer>
@@ -182,16 +183,28 @@ draw(document.getElementById('kb-ext'),'ext');
 draw(document.getElementById('kb-arr'),'arr');
 draw(document.getElementById('kb-med'),'med');
 const CH=[
-  ['Ctrl','',['s','d'],['k','l']],
-  ['Shift','',['s','f'],['j','l']],
-  ['Alt','(Option on macOS)',['a','s','d'],['k','l',';']],
-  ['Meta','(Super / Win / Cmd)',['s','d','f'],['j','k','l']]
+  ['Ctrl','',[['s','d'],['k','l']]],
+  ['Shift','',[['s','f'],['j','l']]],
+  ['Alt','(Option on macOS)',[['a','s','d'],['k','l',';']]],
+  ['Meta','(Super / Win / Cmd)',[['s','d','f'],['j','k','l']]]
 ];
-const mini=a=>a.join(' ').split(' | ').map(g=>`<span class="mini">${g.split(' ').map(k=>`<span>${esc(k)}</span>`).join('')}</span>`).join('<span class="or">or</span>');
-document.getElementById('chords').innerHTML=CH.map(([n,c,l,r])=>{
-  const sw=c&&!c.startsWith('(')?`<span class="sw" style="--c:${c}"></span>`:'';
-  const sub=c.startsWith('(')?`<br><small style="font-weight:400;color:var(--mute)">${esc(c)}</small>`:'';
-  return `<tr><td>${sw}${esc(n).replace('\n','<br>')}${sub}</td><td>${mini(l)}</td><td class="either"></td><td>${mini(r)}</td></tr>`;
-}).join('');
+const KS=40,KP=45,KR=[["asdfghjkl;'",0]],KPOS={};  // modifier chords are all on the home row
+KR.forEach(([ks,o],r)=>[...ks].forEach((k,c)=>KPOS[k]=[(o+c)*KP,r*KP]));
+const KW=Math.max(...Object.values(KPOS).map(p=>p[0]))+KS+2,KH=KS+2;
+const mboard=groups=>{
+  const on=new Set(groups.flat());
+  let cap='',lab='',ln='';
+  for(const [k,[x,y]] of Object.entries(KPOS)){
+    const L=/[a-z]/.test(k)?k.toUpperCase():k, o=on.has(k);
+    cap+=`<rect x="${x}" y="${y}" width="${KS}" height="${KS}" rx="7" class="${o?'on':'cf'}"/>`;
+    lab+=`<text x="${x+6}" y="${y+15}" class="${o?'onl':'cl'}">${esc(L)}</text>`;
+  }
+  for(const g of groups){
+    const pts=g.map(k=>[KPOS[k][0]+KS/2+4,KPOS[k][1]+KS/2+6]);
+    ln+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" class="ln"/>`+pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="6.5" class="dt"/>`).join('');
+  }
+  return `<svg viewBox="-1 -1 ${KW} ${KH}" role="img">${cap}${ln}${lab}</svg>`;
+};
+document.getElementById('chords').innerHTML=CH.map(([n,sub,g])=>`<figure><figcaption><b>${esc(n)}</b>${sub?`<small>${esc(sub)}</small>`:''}</figcaption>${mboard(g)}</figure>`).join('');
 }
 </script>
