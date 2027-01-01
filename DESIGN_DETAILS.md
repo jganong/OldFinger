@@ -19,7 +19,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 - **Mirror image:** the same chord on the other hand. For example, `s`+`f` and `j`+`l` are both Shift. See [Chords](#chords).
 - **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super or Command).
 - **One-shot:** the name for a sticky key in the kanata, Oryx and QMK docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
-- **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. A single chord can be held instead, to keep it on for several keystrokes. Tapping the same sticky modifier twice is harmless; for sticky layers on the Moonlander, see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+- **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. A single chord can be held instead, to keep it on for several keystrokes. See [Sticky keys](#sticky-keys).
 
 ## Design rules
 
@@ -71,6 +71,12 @@ Every chord is typed with one hand, and every chord also has a mirror image on t
 |---|---|
 | In a text editor, tap `s`+`f` with your left hand, then `j`+`i` with your right, then `s`. | Shift+Left selects the character to the left of the cursor. `s` is Left on the Cursor layer. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
 | On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. The hands alternate: left-hand chord, right-hand chord, left-hand key. |
+
+## Sticky keys
+
+Sticky keys can be stacked: Shift, then Alt, then a keycap gives Shift+Alt+that keystroke. The cost is that the stack lasts for one keystroke, so repeating Shift+Alt+key means chording the whole sequence again.
+
+Tapping the same sticky modifier twice is harmless. For sticky layers on the Moonlander, see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 
 ## Optional: sticky Ctrl below Shift
 
