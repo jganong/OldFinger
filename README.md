@@ -19,7 +19,7 @@ There are two versions of OldFinger. Which one you use depends on your keyboard:
 
 I use the Moonlander when I have it with me, and kanata on every other keyboard.
 
-I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [parts of the Custom layer don't work there](DESIGN_DETAILS.md). kanata itself runs on **Microsoft Windows**, and the Moonlander works with almost any computer, but I haven't tested OldFinger on Windows.
+I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [parts of the Custom layer don't work there](DESIGN_DETAILS.md). kanata itself runs on **Microsoft Windows**, and the Moonlander works with almost any computer, but I haven't tested OldFinger there.
 
 ## The semicolon key
 
