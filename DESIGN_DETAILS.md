@@ -7,7 +7,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 ## Glossary
 
 - **Base layer:** what the keycaps do when no layer is on. See [Base layer](#base-layer).
-- **Chord:** two or three keycaps of one hand tapped at the same moment, written with plus signs, like `d`+`f`. The keycaps can go down in any order within about 50 ms. Oryx and QMK call it a *combo*. See [Chords](#chords).
+- **Chord:** two or three keycaps of one hand tapped at the same moment, written with plus signs, like `d`+`f`. The keycaps can go down in any order. Oryx and QMK call it a *combo*. See [Chords](#chords).
 - **Clear Pending:** the `` ` `` keycap above Tab. It cancels any sticky modifier or layer that is waiting, and types nothing. See [The Clear Pending key](#the-clear-pending-key).
 - **Combo:** the name for a chord in the Oryx and QMK docs. A combo works almost exactly like a chord here. The differences are in details, such as what happens when you tap the same layer chord twice, or tap another chord after a layer chord. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 - **Easy-reach zone:** the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift.
