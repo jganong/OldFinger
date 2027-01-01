@@ -13,7 +13,7 @@ OldFinger is made for Linux and tested there (on NixOS). On macOS the typing, ch
 
 ## Linux
 
-OldFinger is used on NixOS (below). On other distributions, install kanata and set it up with kanata's own [Linux setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md), which covers the permissions kanata needs and how to start it automatically. Use `oldfinger.kbd` as the config file.
+I use OldFinger on NixOS (see below). On other distributions, install kanata and set it up with kanata's own [Linux setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md), which covers the permissions kanata needs and how to start it automatically. Use `oldfinger.kbd` as the config file.
 
 These generic steps haven't been tested with OldFinger.
 
@@ -29,7 +29,10 @@ NixOS has a kanata module, which also sets up the permissions kanata needs.
      keyboards.internal-laptop.configFile = ./oldfinger.kbd;
    };
    ```
-3. Run `sudo nixos-rebuild switch`. The service is named after the keyboard in the config, so it's called `kanata-internal-laptop`: `systemctl status kanata-internal-laptop` shows whether it's running, `journalctl -u kanata-internal-laptop` shows its messages, and `sudo systemctl restart kanata-internal-laptop` restarts it.
+3. Run `sudo nixos-rebuild switch`. The service is named after the keyboard in the config, so it's called `kanata-internal-laptop`. (`internal-laptop` is just a name. It doesn't limit kanata to the laptop's keyboard.)
+   - `systemctl status kanata-internal-laptop` shows whether it's running.
+   - `journalctl -u kanata-internal-laptop` shows its messages.
+   - `sudo systemctl restart kanata-internal-laptop` restarts it.
 
 With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
 
@@ -95,7 +98,7 @@ On a Mac, Meta is Cmd and Alt is Option. The Custom layer's brightness keys (`l`
 ## If something goes wrong
 
 - **Keyboard stuck or behaving oddly:** hold Left Ctrl and Space, then press Esc. That stops kanata and gives you your normal keyboard back. On NixOS, start it again with `sudo systemctl restart kanata-internal-laptop`.
-- **Nothing changes:** check that kanata is running.
+- **Nothing changes:** check that kanata is running. On NixOS: `systemctl status kanata-internal-laptop`.
 - **kanata won't start, or you edited the file:** check that kanata accepts the layout file. The published file has been checked many times, so this mostly matters after your own changes:
   ```bash
   kanata --check --cfg ~/.config/kanata/oldfinger.kbd
