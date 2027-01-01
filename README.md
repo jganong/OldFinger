@@ -199,4 +199,4 @@ Select a word and try the copy sequence. Then put the cursor where you want the 
 
 ## Credits and license
 
-I built OldFinger with [kanata](https://github.com/jtroo/kanata) by jtroo, ZSA's Oryx and QMK. OldFinger is released under the [MIT license](LICENSE).
+I built OldFinger with [kanata](https://github.com/jtroo/kanata) by jtroo and ZSA's Oryx. OldFinger is released under the [MIT license](LICENSE).

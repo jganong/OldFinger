@@ -4,21 +4,21 @@ My goals for OldFinger are comfort, accuracy, less tension in my hands, less to 
 
 Speed comes second to all of these goals. A sequence of [chords](#glossary) takes longer to type than the same shortcut with home row mods, a tap-and-hold setup where a home-row keycap types its letter when tapped and acts as a modifier when held down. But chords never need a keycap held down, and I haven't had timing problems with them. With tap-and-hold I did: a letter held a little too long turned into a modifier I didn't mean, and those surprises made me tense, which is the opposite of what I want from a keyboard.
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the difference noted in [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS, see [INSTALL.md](INSTALL.md). kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger there.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the difference noted in [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS, see [INSTALL.md](INSTALL.md). kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger there.
 
 ## Glossary
 
 - **Base layer:** what the keycaps do when no layer is on. See [Base layer](#base-layer).
-- **Chord:** two or three keycaps of one hand tapped at the same moment, written with plus signs, like `d`+`f`. The keycaps can go down in any order. Oryx and QMK call it a *combo*. See [Chords](#chords).
+- **Chord:** two or three keycaps of one hand tapped at the same moment, written with plus signs, like `d`+`f`. The keycaps can go down in any order. Oryx calls it a *combo*. See [Chords](#chords).
 - **Clear Pending:** the `` ` `` keycap above Tab. It cancels any sticky modifier or layer that is waiting, and types nothing. See [The Clear Pending key](#the-clear-pending-key).
-- **Combo:** the name for a chord in the Oryx and QMK docs. A combo works almost exactly like a chord here. The differences are in details, such as what happens when you tap the same layer chord twice, or tap another chord after a layer chord. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+- **Combo:** the name for a chord in the Oryx docs. A combo works almost exactly like a chord here. The differences are in details, such as what happens when you tap the same layer chord twice, or tap another chord after a layer chord. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 - **Easy-reach zone:** the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift.
 - **Keycap:** a physical key you press, named by the label printed on it on a standard US keyboard.
 - **Keystroke:** what is sent to the computer when you press a keycap.
 - **Layer:** a set of new keystrokes for some keycaps, turned on by a chord. Keycaps that a layer doesn't change keep their base-layer keystrokes. See [Layers](#layers).
 - **Mirror image:** the same chord on the other hand. For example, `s`+`f` and `j`+`l` are both Shift. See [Chords](#chords).
 - **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super or Command).
-- **One-shot:** the name for a sticky key in the kanata, Oryx and QMK docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+- **One-shot:** the name for a sticky key in the kanata and Oryx docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 - **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. A single chord can be held instead, to keep it on for several keystrokes. See [Sticky keys](#sticky-keys).
 
 ## Design rules
@@ -149,9 +149,7 @@ The Moonlander's lights show which layer is on. When a layer turns on, only the 
 The two engines need different implementations of this spec:
 
 - **kanata:** `XX` (a no-op) on every layer. In kanata, any key press ends a one-shot, including a key that does nothing.
-- **QMK (Moonlander):** a macro that taps **Num Lock twice**. QMK ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer (`has_anykey()` in `quantum/action_util.c`). So `KC_NO` leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
-
-If you build OldFinger on another QMK keyboard, the Num Lock macro should work there too. In the Moonlander's QMK source from Oryx, it is `ST_MACRO_0` in `keymap.c`: `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
+- **Moonlander (Oryx):** a macro that taps **Num Lock twice**. The Moonlander ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer. So an empty key leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
 
 ## Known bug: chords after a layer chord on the Moonlander
 
@@ -162,7 +160,7 @@ On the Moonlander, a chord typed after a layer chord fails if its keycaps mean s
 
 kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
 
-**Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the NumbSym layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
+**Cause.** The Moonlander matches a combo by what the keycaps type on the active layer, not by which physical keycaps are pressed. On the NumbSym layer the `d` and `f` keycaps type `[` and `]`, so the `d`+`f` combo no longer matches.
 
 **Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, `j`+`l` then `d`+`f` then `j` types `$`. This is the order the README teaches in [Holding keys down](README.md#holding-keys-down).
 
