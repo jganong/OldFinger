@@ -63,7 +63,12 @@ Each chord uses two or three keycaps of one hand (Shift skips the keycap in betw
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-The MouseFN chord is the two keycaps under `d` and `f`. On columnar keyboards like the Moonlander, that's `c`+`v`. On staggered laptop keyboards it can feel like `x`+`c`, so both kanata and the Moonlander accept `c`+`v` and `x`+`c`. The right hand needs only `m`+`,`, which sits under `j` and `k` on every keyboard I've tried. The Custom chord works the same way: `m`+`k` on the right, and `d`+`c` or `d`+`v` on the left, depending on the stagger.
+Two left-hand chords use a keycap from the row below the home row, and that row lines up differently on different keyboards. On columnar keyboards like the Moonlander, each keycap sits straight below the one above it. On staggered laptop keyboards, the bottom row is shifted sideways, so the keycap that feels like it's under a home-row keycap can be the one next to it. So both kanata and the Moonlander accept two versions of each of these chords:
+
+- **MouseFN**, the two keycaps under `d` and `f`: `c`+`v` on a columnar keyboard, or `x`+`c` on a staggered one.
+- **Custom**, `d` and the keycap under `f`: `d`+`v` on a columnar keyboard, or `d`+`c` on a staggered one.
+
+The right hand needs only one version of each, `m`+`,` for MouseFN and `m`+`k` for Custom, because `m` and `,` line up under `j` and `k` on every keyboard I've tried.
 
 Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which I find more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand.
 
