@@ -151,7 +151,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Solution:** I put the arrows on the Cursor layer, in the left hand's [easy-reach zone](DESIGN_DETAILS.md#glossary): `e` up, `s` left, `d` down, `f` right. They keep the upside-down T of most keyboards' arrow keycaps, but they're in the same place on every keyboard. The mouse keys on MouseFN use the same keycaps, so the cursor and the pointer move the same way.
 
-Home, End, Page Up, Page Down, Insert and Delete are on the Cursor layer too, on the right hand's home row, so each hand can stay on the home row.
+Home, End, Page Up, Page Down, Insert and Delete are on the Cursor layer too, under the right hand, so neither hand has to leave the home row.
 
 | Try it in a text editor | What happens |
 |---|---|
