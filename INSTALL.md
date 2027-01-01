@@ -1,6 +1,6 @@
 # Installing OldFinger
 
-OldFinger runs on [kanata](https://github.com/jtroo/kanata), a free keyboard remapper. Kanata reads your keyboard, applies the layout, and passes the result to your computer. Your keyboard itself is not changed, and stopping kanata gives you your normal keyboard back.
+OldFinger runs on [kanata](https://github.com/jtroo/kanata), a free keyboard remapper. kanata reads your keyboard, applies the layout, and passes the result to your computer. Your keyboard itself is not changed, and stopping kanata gives you your normal keyboard back.
 
 OldFinger is made for Linux and tested there (on NixOS). On macOS the typing, chords, layers and Clear Pending work; the screen brightness keys don't, and the media and mouse keys haven't been checked. kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger there.
 
@@ -53,7 +53,7 @@ On macOS, kanata needs Karabiner's virtual keyboard driver. It doesn't need the 
    brew install --cask karabiner-elements   # provides the driver
    brew install kanata
    ```
-   Kanata's [release notes](https://github.com/jtroo/kanata/releases) say which driver version each release needs. If they don't match, install that driver version directly.
+   kanata's [release notes](https://github.com/jtroo/kanata/releases) say which driver version each release needs. If they don't match, install that driver version directly.
 2. Activate the driver and allow it under **System Settings → General → Login Items & Extensions** if asked:
    ```bash
    /Applications/.Karabiner-VirtualHIDDevice-Manager.app/Contents/MacOS/Karabiner-VirtualHIDDevice-Manager activate
@@ -96,7 +96,7 @@ On a Mac, Meta is Cmd and Alt is Option. The Custom layer's brightness keys (`l`
 
 - **Keyboard stuck or behaving oddly:** press Left Ctrl + Space + Esc to stop kanata.
 - **Nothing changes:** check that kanata is running.
-- **Kanata won't start, or you edited the file:** check that kanata accepts the layout file. The published file has been checked many times, so this mostly matters after your own changes:
+- **kanata won't start, or you edited the file:** check that kanata accepts the layout file. The published file has been checked many times, so this mostly matters after your own changes:
   ```bash
   kanata --check --cfg ~/.config/kanata/oldfinger.kbd
   ```
