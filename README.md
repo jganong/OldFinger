@@ -17,7 +17,7 @@ There are two versions of OldFinger. Which one you use depends on your keyboard:
 - **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [OldFinger layout in Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer: just plug it in. That means it can also work where kanata can't: on computers whose software is locked down, such as Chromebooks and work or library computers.
 - **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keyboard. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
 
-I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: use the Moonlander when you have it with you, and kanata on every other keyboard. With kanata, I can be productive with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
+I use the Moonlander when I have it with me, and kanata on every other keyboard.
 
 I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [parts of the Custom layer don't work there](DESIGN_DETAILS.md). kanata itself runs on **Microsoft Windows**, and the Moonlander works with almost any computer, but I haven't tested OldFinger on Windows.
 
@@ -29,7 +29,7 @@ I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [
 
 In this guide, a [**keycap**](DESIGN_DETAILS.md#glossary) is a physical key you press, named by the label printed on it, and a [**keystroke**](DESIGN_DETAILS.md#glossary) is what OldFinger sends to the computer when you press it.
 
-Moving Space and Enter to the semicolon key may be the hardest change to get used to. Space is the most common keystroke, so I wanted it right under a finger. When my thumbs feel up to it, I can still use the space bar, or the top thumb keycap on either side of the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too.
+Moving Space and Enter to the semicolon key may be the hardest change to get used to. When my thumbs feel up to it, I can still use the space bar, or the top thumb keycap on either side of the Moonlander, so my pinky doesn't do all the work. A laptop's Enter key still works too.
 
 Tapping two or three keycaps of one hand at the same moment is called a [**chord**](DESIGN_DETAILS.md#glossary). I write a chord with plus signs: `d`+`f` turns on the NumbSym [layer](DESIGN_DETAILS.md#glossary), where the semicolon key types a real semicolon instead of Space.
 
@@ -106,7 +106,7 @@ To repeat a keystroke that takes a sequence of chords, tap the whole sequence ag
 | `j` `k` `l` | `4` `5` `6` |
 | `m` `,` `.` | `1` `2` `3` |
 
-The Shifted layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
+The Shifted layer gives you the shifted versions of the digits.
 
 | Try it in a text editor | What happens |
 |---|---|
@@ -114,13 +114,13 @@ The Shifted layer gives you the shifted versions of the digits. If you know wher
 | Hold `d`+`f` and tap `m`, `,` and `.` in order, then let go of `d`+`f`. | You get `123`, and the keycaps go back to typing letters. |
 | Tap `e`+`r`, then `j`. | You get `$`. |
 
-The number row still works. When I'm holding my phone in my left hand, I can type a long phone number with just my right hand.
+The number row still works.
 
 ## Function keys
 
 **Gripe:** I rarely use the function keys, and their keycaps are hard to reach when I do need them.
 
-**Solution:** I put the function keys on the MouseFN layer, on the same keycaps as the digits on the NumbSym layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is. F11 and F12 have no matching digit, so I put them on keycaps to the right of the number pad. OldFinger only sends the keystroke; each app decides what it does.
+**Solution:** I put the function keys on the MouseFN layer, on the same keycaps as the digits on the NumbSym layer. OldFinger only sends the keystroke; each app decides what it does.
 
 | Try it in Firefox on Linux | What happens |
 |---|---|
@@ -149,7 +149,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the arrow keycaps takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**Solution:** I put the arrows on the Cursor layer, in the left hand's [easy-reach zone](DESIGN_DETAILS.md#glossary): `e` up, `s` left, `d` down, `f` right. They keep the upside-down T of most keyboards' arrow keycaps, but they're in the same place on every keyboard. The mouse keys on MouseFN use the same keycaps, so the cursor and the pointer move the same way.
+**Solution:** I put the arrows on the Cursor layer, in the usual upside-down T on `e` `s` `d` `f`, the same on every keyboard.
 
 Home, End, Page Up, Page Down, Insert and Delete are on the Cursor layer too, under the right hand, so neither hand has to leave the home row.
 
@@ -167,7 +167,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Cursor layer too, un
 
 **Gripe:** Media keycaps move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
-**Solution:** I put my media keys on the right hand's home row of the Custom layer, and left the left hand free for your own keystrokes. I've tested the media keys on Linux. On a Mac, brightness doesn't work, and I haven't checked the volume keys.
+**Solution:** I put my media keys on the right hand's home row of the Custom layer, and left the left hand free for your own keystrokes.
 
 | Try it | Keystroke sent |
 |---|---|

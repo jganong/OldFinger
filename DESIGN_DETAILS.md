@@ -6,6 +6,8 @@ Raw typing speed comes second to all of these goals. A sequence of [chords](#glo
 
 This document describes the layout independently of any one keyboard, so you can remake it with methods other than the ones I used: [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander. They should behave the same, apart from the difference noted in [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything in this document works on Linux with either version. For macOS, see [INSTALL.md](INSTALL.md). kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger on Windows.
 
+I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: the Moonlander when I have it with me, and kanata on every other keyboard. With kanata, I can be productive with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
+
 ## Glossary
 
 - **Base layer:** what the keycaps do when no layer is on. See [Base layer](#base-layer).
@@ -46,6 +48,8 @@ Everything not listed types what is printed on it.
 | Right of `p` (`[`) | Esc | Esc without leaving the letter rows |
 | Right of `l` (`;`) | Space | Space without a thumb |
 | Shift, Ctrl, Alt, Meta | sticky versions of themselves | no holding |
+
+Space is the most common keystroke, so I wanted it right under a finger: on `;`, where the right pinky already rests.
 
 ## Chords
 
@@ -110,6 +114,8 @@ A keycap that a layer doesn't list types what it types on the base layer. For ex
 - Right hand, a numpad: `7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`.
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` types `;` (on the base layer it is Space), and `'` types `'`.
+
+I hunt and peck numbers with one hand anyway, so a number pad under one hand suits me. When I'm holding my phone in my left hand, I can type a long phone number with just my right hand.
 
 ### Shifted (`e`+`r` or `u`+`i`)
 
