@@ -26,13 +26,13 @@ NixOS has a kanata module, which also sets up the permissions kanata needs.
    ```nix
    services.kanata = {
      enable = true;
-     keyboards.internal-laptop.configFile = ./oldfinger.kbd;
+     keyboards.oldfinger.configFile = ./oldfinger.kbd;
    };
    ```
-3. Run `sudo nixos-rebuild switch`. The service is named after the keyboard in the config, so it's called `kanata-internal-laptop`. (`internal-laptop` is just a name. It doesn't limit kanata to the laptop's keyboard.)
-   - `systemctl status kanata-internal-laptop` shows whether it's running.
-   - `journalctl -u kanata-internal-laptop` shows its messages.
-   - `sudo systemctl restart kanata-internal-laptop` restarts it.
+3. Run `sudo nixos-rebuild switch`. The service is called `kanata-oldfinger`:
+   - `systemctl status kanata-oldfinger` shows whether it's running.
+   - `journalctl -u kanata-oldfinger` shows its messages.
+   - `sudo systemctl restart kanata-oldfinger` restarts it.
 
 With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
 
@@ -97,8 +97,8 @@ On a Mac, Meta is Cmd and Alt is Option. The Custom layer's brightness keys (`l`
 
 ## If something goes wrong
 
-- **Keyboard stuck or behaving oddly:** hold Left Ctrl and Space, then press Esc. That stops kanata and gives you your normal keyboard back. On NixOS, start it again with `sudo systemctl restart kanata-internal-laptop`.
-- **Nothing changes:** check that kanata is running. On NixOS: `systemctl status kanata-internal-laptop`.
+- **Keyboard stuck or behaving oddly:** hold Left Ctrl and Space, then press Esc. That stops kanata and gives you your normal keyboard back. On NixOS, start it again with `sudo systemctl restart kanata-oldfinger`.
+- **Nothing changes:** check that kanata is running. On NixOS: `systemctl status kanata-oldfinger`.
 - **kanata won't start, or you edited the file:** check that kanata accepts the layout file. The published file has been checked many times, so this mostly matters after your own changes:
   ```bash
   kanata --check --cfg ~/.config/kanata/oldfinger.kbd
