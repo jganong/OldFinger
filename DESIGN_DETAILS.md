@@ -165,7 +165,7 @@ If you build OldFinger on another QMK keyboard, the Num Lock macro should work t
 
 These are the kanata settings. On the Moonlander, sticky keys don't time out: they stay on until the next key press, or until you tap Clear Pending.
 
-With kanata, a sticky key lapses if you wait too long. For example, tap `s`+`f`, wait two seconds, then tap `a`: you get a plain `a`. If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/oldfinger.kbd`.
+With kanata, a sticky key lapses if you wait too long. For example, tap `s`+`f`, wait two seconds, then tap `a`: you get a plain `a`.
 
 | Setting | Value | Notes |
 |---|---|---|
