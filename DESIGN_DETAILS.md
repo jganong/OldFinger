@@ -33,7 +33,7 @@ These rules serve the goals above.
 
 ## The shared-keys rule
 
-The layout lives in the [easy-reach zone](#glossary). One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keycaps. Keycaps that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
+The layout lives in the [easy-reach zone](#glossary). One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keycaps. Keycaps that only some keyboards have keep their normal function, and the layout never depends on them. Some of them, like the arrow keys, are too useful to go without, so the layout repeats them as keystrokes in the easy-reach zone, the same on every keyboard.
 
 ## Base layer
 
