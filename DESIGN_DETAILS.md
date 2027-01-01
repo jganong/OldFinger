@@ -27,9 +27,9 @@ These rules serve the goals above.
 
 1. **No thumbs needed.** The thumbs are the problem joint, so nothing requires them.
 2. **No holding.** Every modifier and layer is sticky (a "one-shot"), whether it comes from a chord or a keycap: tap it, release, press the next keycap. It lasts for one keystroke.
-3. **No pinky stretches.** Backspace, Space, Enter and Esc are all reachable without the pinky leaving its home position by more than one key.
+3. **No pinky stretches.** Backspace, Space, Enter and Esc are all reachable without the pinky moving more than one keycap's distance from its home position.
 4. **Everything within one row of the home row.** Modifiers and layers come from chords on the home row or the row just above or below it.
-5. **Same habits on every keyboard.** See the shared-keys rule below.
+5. **Same habits on every keyboard.** See [the shared-keys rule](#the-shared-keys-rule) below.
 
 ## The shared-keys rule
 
