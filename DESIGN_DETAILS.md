@@ -158,9 +158,7 @@ Everywhere else, the most common keystrokes get the easiest keycaps. Enter is th
 
 ## Lights on the Moonlander
 
-The Moonlander's lights show which layer is on. When a layer turns on, only the keys that do something new on that layer light up, so the lit keys are the ones worth pressing. Each layer has its own color: green for NumbSym, red for Shifted, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors.
-
-The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key.
+The Moonlander's lights show which layer is on. When a layer turns on, only the keys that do something new on that layer light up, so the lit keys are the ones worth pressing. Each layer has its own color: green for NumbSym, red for Shifted, magenta for MouseFN, blue for Cursor, and yellow for Custom. On the base layer the lights are off. The cheat sheet uses the same colors. The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key.
 
 ## The Clear Pending key
 
