@@ -115,7 +115,7 @@ A keycap that a layer doesn't list types what it types on the base layer. For ex
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` types `;` (on the base layer it is Space), and `'` types `'`.
 
-I hunt and peck numbers with one hand anyway, so a number pad under one hand suits me. When I'm holding my phone in my left hand, I can type a long phone number with just my right hand.
+When I'm holding my phone in my left hand, I can type a long phone number on the number pad with just my right hand. The number row is still useful too: I can't touch type it, but I can hunt and peck numbers on it with one hand.
 
 ### Shifted (`e`+`r` or `u`+`i`)
 
