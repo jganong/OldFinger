@@ -2,7 +2,7 @@
 
 OldFinger runs on [kanata](https://github.com/jtroo/kanata), a free keyboard remapper. Kanata reads your keyboard, applies the layout, and passes the result to your computer. Your keyboard itself is not changed, and stopping kanata gives you your normal keyboard back.
 
-OldFinger is made for Linux and tested there (on NixOS). On macOS the typing, chords, layers and Clear Pending work; the screen brightness keys don't, and the media and mouse keys haven't been checked. Windows hasn't been tested.
+OldFinger is made for Linux and tested there (on NixOS). On macOS the typing, chords, layers and Clear Pending work; the screen brightness keys don't, and the media and mouse keys haven't been checked. kanata itself runs on Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger on Windows.
 
 **ZSA Moonlander owners:** you don't need any of this. Open the [Oryx layout](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0), add it to your account, and flash it as usual.
 
