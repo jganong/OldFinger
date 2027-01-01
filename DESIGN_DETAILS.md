@@ -2,9 +2,9 @@
 
 My goals for OldFinger are comfort, accuracy, less tension in my hands, less to keep track of in my head, and every keystroke I need within the [easy-reach zone](#glossary).
 
-Raw typing speed comes second to all of these goals. A sequence of [chords](#glossary) takes longer to type than the same shortcut with home row mods, a tap-and-hold setup where a home-row keycap types its letter when tapped and acts as a modifier when held down. But chords never need a keycap held down, and I haven't had timing problems with them. With tap-and-hold I did: a letter held a little too long turned into a modifier I didn't mean, and those surprises made me tense, which is the opposite of what I want from a keyboard.
+Raw typing speed comes second to all of these goals. A sequence of [chords](#glossary) takes longer to type than the same shortcut with home row mods, where a home-row keycap types its letter when tapped and acts as a modifier when held down. But chords never need a keycap held down, and I haven't had timing problems with them. With home row mods I did: a letter held a little too long turned into a modifier I didn't mean, and those surprises made me tense, which is the opposite of what I want from a keyboard.
 
-This document describes the layout independently of any one keyboard, so you can remake it with methods other than the two I used. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the difference noted in [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS, see [INSTALL.md](INSTALL.md). kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger there.
+This document describes the layout independently of any one keyboard, so you can remake it with methods other than the two I used. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the difference noted in [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything in this document works on Linux with either version. For macOS, see [INSTALL.md](INSTALL.md). kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger on Windows.
 
 ## Glossary
 
@@ -26,14 +26,14 @@ This document describes the layout independently of any one keyboard, so you can
 These rules serve the goals above.
 
 1. **No thumbs needed.** The thumbs are the problem joint, so nothing requires them.
-2. **No holding.** Every modifier and layer, chord or key, is sticky (a "one-shot"): tap it, release, press the next keycap. It lasts for one keystroke.
+2. **No holding.** Every modifier and layer is sticky, whether it comes from a chord or a keycap, (a "one-shot"): tap it, release, press the next keycap. It lasts for one keystroke.
 3. **No pinky stretches.** Backspace, Space, Enter and Esc are all reachable without the pinky leaving its home position by more than one key.
 4. **Everything within one row of the home row.** Modifiers and layers come from chords on the home row or the row just above or below it.
 5. **Same habits on every keyboard.** See the shared-keys rule below.
 
 ## The shared-keys rule
 
-The layout lives in the [easy-reach zone](#glossary). One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keycaps. Keycaps that only some keyboards have keep their normal function, and the layout never depends on them. Some of them, like the arrow keys, are too useful to go without, so the layout repeats them as keystrokes in the easy-reach zone, the same on every keyboard.
+The layout lives in the [easy-reach zone](#glossary). One more keycap gets a special job: the `` ` `` keycap (above Tab) is Clear Pending. Every keyboard has all these keycaps. Keycaps that only some keyboards have keep their normal function, and the layout never depends on them. Some of them, like the arrow keys, are too useful to go without, so the layout repeats them as keystrokes in the easy-reach zone, the same on every keyboard.
 
 ## Base layer
 
@@ -63,7 +63,7 @@ Each chord uses two or three keycaps of one hand (Shift skips the keycap in betw
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-MouseFN is the two keycaps under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both kanata and the Moonlander accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`. Custom is `m`+`k` on the right hand; its left-hand mirror is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so both are accepted.
+The MouseFN chord is the two keycaps under `d` and `f`. On columnar keyboards like the Moonlander, that's `c`+`v`. On staggered laptop keyboards it can feel like `x`+`c`, so both versions accept both. The right hand needs only `m`+`,`, which sits under `j` and `k` on every keyboard I've tried. The Custom chord works the same way: `m`+`k` on the right, and `d`+`c` or `d`+`v` on the left, depending on the stagger.
 
 Every chord is typed with one hand, and every chord also has a mirror image on the other hand that does the same thing. The mirror images are there so that a sequence of chords can alternate hands, which I find more comfortable than pressing several chords in a row with the same hand. Alternating is optional. Because every chord is sticky, each one can be tapped and released before the next, so any sequence can also be typed with one hand.
 
@@ -136,7 +136,7 @@ For shifted function keys, tap Shift before the layer chord.
 
 ## Why Enter takes a chord
 
-Everywhere else, the most common keystrokes get the easiest keycaps. Enter is the one deliberate exception. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. An earlier version put Enter on `'`, and it was easy to hit Enter when an apostrophe was meant. Now Enter is on `;` in the MouseFN layer, so it takes a chord first and is hard to hit by accident, and `'` types an apostrophe again. A keyboard's own Enter key still works where there is one. The Moonlander has no key where Enter usually is, so on the Moonlander Enter is always `c`+`v`, then `;`.
+Everywhere else, the most common keystrokes get the easiest keycaps. Enter is the one deliberate exception. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. An earlier version put Enter on `'`, and it was easy to hit Enter when an apostrophe was meant. Now Enter is on `;` on the MouseFN layer, so it takes a chord first and is hard to hit by accident, and `'` types an apostrophe again. A keyboard's own Enter key still works where there is one. The Moonlander has no key where Enter usually is, so on the Moonlander Enter is always `c`+`v`, then `;`.
 
 ## Lights on the Moonlander
 
@@ -146,7 +146,7 @@ The Moonlander's lights show which layer is on. When a layer turns on, only the 
 
 **Spec:** the `` ` `` key (above Tab) cancels any active sticky modifier or sticky layer, and types nothing. It does the same on every layer.
 
-The two engines need different implementations of this spec:
+The two versions need different implementations of this spec:
 
 - **kanata:** `XX` (a no-op) on every layer. In kanata, any key press ends a one-shot, including a key that does nothing.
 - **Moonlander (Oryx):** a macro that taps **Num Lock twice**. The Moonlander ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer. So a key set to do nothing leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
@@ -155,7 +155,7 @@ The two engines need different implementations of this spec:
 
 On the Moonlander, a chord typed after a layer chord fails if its keycaps mean something else on that layer. The keycaps type their layer characters instead, and the first one uses up the sticky layer. For example:
 
-- `d`+`f` then `d`+`f` types `[f` instead of keeping the NumbSym layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
+- `d`+`f` then `d`+`f` types `[f` instead of keeping the NumbSym layer on. So on the Moonlander, tapping a sticky layer twice breaks it, though tapping a sticky modifier twice is harmless.
 - `d`+`f` then `s`+`f` then `j` types `\fj` instead of `$`, because on NumbSym `s` is `\` and `f` is `]`.
 
 kanata doesn't have the bug, because its chords belong to physical keycaps whatever layer is on.
@@ -174,6 +174,8 @@ If you have many keystrokes of your own, most of them are probably ones you rare
 
 ## How I tested it
 
-I changed the design a little at a time, editing the Moonlander layout at [layout.new](https://layout.new) in Google Chrome. After each change I typed with it for about 20 minutes, then stopped and did a hand stretch. If I burped during the stretch, that told me the change was putting tension in my hands, so I undid it or tried something else. When I found a design I liked, Claude read the layout through ZSA's API and updated `oldfinger.kbd` to match, so the kanata version stayed in sync with the Moonlander. I only got access to Claude near the end of the project, though. Before that, I edited `oldfinger.kbd` by hand after each change, so if you don't have Claude or don't want to use it, keeping the two versions in sync by hand is definitely possible.
+I changed the design a little at a time, editing the Moonlander layout at [layout.new](https://layout.new) in Google Chrome. After each change I typed with it for about 20 minutes, then stopped and did a hand stretch. If I burped during the stretch, that told me the change was putting tension in my hands, so I undid it or tried something else.
+
+When I found a design I liked, Claude read the layout through ZSA's API and updated `oldfinger.kbd` to match, so the kanata version stayed in sync with the Moonlander. I only got access to Claude near the end of the project, though. Before that, I edited `oldfinger.kbd` by hand after each change, so if you don't have Claude or don't want to use it, keeping the two versions in sync by hand is definitely possible.
 
 None of this is scientific, and I don't know whether it will work for anyone else. But it works for me: at the end of the day, my thumbs hurt less.
