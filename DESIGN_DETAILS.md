@@ -2,7 +2,7 @@
 
 My goals for OldFinger are comfort, accuracy, less tension in my hands, less to keep track of in my head, and every keystroke I need within the [easy-reach zone](#glossary). Speed comes second to all of them.
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the differences noted in [Timing](#timing) and [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS and Windows, see [INSTALL.md](INSTALL.md).
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the differences noted in [Timing](#timing) and [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS, see [INSTALL.md](INSTALL.md). Windows hasn't been tested.
 
 ## Glossary
 
@@ -15,7 +15,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 - **Keystroke:** what is sent to the computer when you press a keycap.
 - **Layer:** a set of new keystrokes for some keycaps, turned on by a chord. Keycaps that a layer doesn't change keep their base-layer keystrokes. See [Layers](#layers).
 - **Mirror image:** the same chord on the other hand. For example, `s`+`f` and `j`+`l` are both Shift. See [Chords](#chords).
-- **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super, Windows or Command).
+- **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super or Command).
 - **One-shot:** the name for a sticky key in the kanata, Oryx and QMK docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 - **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. Hold it instead to keep it on for several keystrokes. See [Sticky keys](#sticky-keys).
 
@@ -140,7 +140,6 @@ For shifted function keys, tap Shift before the layer chord.
 - Screen brightness is Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Macs have no Print Screen key, so on macOS `'` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
   - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted (`e r`), then `j` ($, which is Shift+4).
-  - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
 ## Why Enter takes a chord
 

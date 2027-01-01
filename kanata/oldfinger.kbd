@@ -8,7 +8,7 @@
 ;;   - NumbSym layer (d+f or j+k) and Shifted layer (e+r or u+i).
 ;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
 ;;       s+d / k+l      Ctrl      s+f / j+l      Shift
-;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)
+;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Cmd)
 ;;   - MouseFN layer (c+v, x+c or m+,): mouse movement and clicks on the left
 ;;     hand, F1 to F12 on the right hand where the NumbSym layer has
 ;;     its digits, and Enter on ;.
@@ -33,9 +33,7 @@
   ;; own firmware, configured in ZSA Oryx:
   ;;   https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0
   ;; The Moonlander is excluded here so kanata doesn't remap its keys a
-  ;; second time. This works on Linux and macOS only: the standard Windows
-  ;; kanata remaps every keyboard, so stop it while using the Moonlander.
-  ;; (Kanata works on Windows, but this file hasn't been tested there.)
+  ;; second time. (This file hasn't been tested on Windows.)
   linux-dev-names-exclude (
      "ZSA Technology Labs Moonlander Mark I"
   )

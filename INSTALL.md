@@ -1,8 +1,8 @@
 # Installing OldFinger
 
-OldFinger runs on [kanata](https://github.com/jtroo/kanata), a free keyboard remapper for Linux, macOS and Windows. Kanata reads your keyboard, applies the layout, and passes the result to your computer. Your keyboard itself is not changed, and stopping kanata gives you your normal keyboard back.
+OldFinger runs on [kanata](https://github.com/jtroo/kanata), a free keyboard remapper. Kanata reads your keyboard, applies the layout, and passes the result to your computer. Your keyboard itself is not changed, and stopping kanata gives you your normal keyboard back.
 
-OldFinger is made for Linux and tested there (on NixOS). On macOS the typing, chords, layers and Clear Pending work; the screen brightness keys don't, and the media and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander, but it hasn't been tested.
+OldFinger is made for Linux and tested there (on NixOS). On macOS the typing, chords, layers and Clear Pending work; the screen brightness keys don't, and the media and mouse keys haven't been checked. Windows hasn't been tested.
 
 **ZSA Moonlander owners:** you don't need any of this. Open the [Oryx layout](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0), add it to your account, and flash it as usual.
 
@@ -91,12 +91,6 @@ sudo launchctl load /Library/LaunchDaemons/com.kanata.plist
 ```
 
 On a Mac, Meta is Cmd and Alt is Option. The Custom layer's brightness keys (`l` and `;`) and Print Screen (`'`) do nothing on a Mac.
-
-## Windows
-
-Kanata and the Moonlander both work on Windows, but `oldfinger.kbd` hasn't been tested there. Follow kanata's own [usage instructions](https://github.com/jtroo/kanata#usage) and its [tips for running it in the background](https://github.com/jtroo/kanata/discussions/193), using `oldfinger.kbd` as the config file. If something doesn't work, you're on your own, I'm afraid: I don't have a Windows computer to debug it on. On Windows, Meta is the Windows key.
-
-**If you also use a ZSA Moonlander on the same Windows computer:** the standard Windows version of kanata remaps every keyboard, so it would remap the Moonlander's keystrokes a second time (for example, NumbSym `;` would come out as Space). Stop kanata while you use the Moonlander. On Linux and macOS this isn't a problem, because the file tells kanata to leave the Moonlander alone.
 
 ## If something goes wrong
 
