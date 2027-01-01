@@ -74,7 +74,7 @@ Every chord is typed with one hand, and every chord also has a mirror image on t
 
 ## Sticky keys
 
-Sticky keys can be stacked: Shift, then Alt, then a keycap gives Shift+Alt+that keystroke. The cost is that the stack lasts for one keystroke, so repeating Shift+Alt+key means chording the whole sequence again.
+Sticky keys can be stacked: Shift, then Alt, then a keycap gives Shift+Alt+that keystroke. The cost is that the stack lasts for one keystroke, so repeating it means chording the whole sequence again.
 
 Tapping the same sticky modifier twice is harmless. For sticky layers on the Moonlander, see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
 
