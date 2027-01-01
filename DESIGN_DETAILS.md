@@ -19,7 +19,6 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 - **Mirror image:** the same chord on the other hand. For example, `s`+`f` and `j`+`l` are both Shift. See [Chords](#chords).
 - **Modifier:** Shift, Ctrl, Alt (Option on macOS) or Meta (Super or Command).
 - **One-shot:** the name for a sticky key in the kanata and Oryx docs. A one-shot key works almost exactly like a sticky key here. The differences are in details, such as tapping the same sticky layer twice, which works in kanata but not on the Moonlander. See [Known bug: chords after a layer chord on the Moonlander](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
-- **QMK:** the open-source firmware that runs on the Moonlander. Oryx turns your layout into QMK source code, which you can download from the Oryx page and then edit by hand for things Oryx doesn't offer. This is entirely optional, and I have never tried it.
 - **Sticky:** a modifier or layer that stays on after you let go of it, until the next keystroke. A single chord can be held instead, to keep it on for several keystrokes. See [Sticky keys](#sticky-keys).
 
 ## Design rules
@@ -150,7 +149,7 @@ The Moonlander's lights show which layer is on. When a layer turns on, only the 
 The two engines need different implementations of this spec:
 
 - **kanata:** `XX` (a no-op) on every layer. In kanata, any key press ends a one-shot, including a key that does nothing.
-- **Moonlander (Oryx):** a macro that taps **Num Lock twice**. The Moonlander ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer. So an empty key leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
+- **Moonlander (Oryx):** a macro that taps **Num Lock twice**. The Moonlander ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer. So a key set to do nothing leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
 
 ## Known bug: chords after a layer chord on the Moonlander
 
@@ -159,13 +158,11 @@ On the Moonlander, a chord typed after a layer chord fails if its keycaps mean s
 - `d`+`f` then `d`+`f` types `[f` instead of keeping the NumbSym layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
 - `d`+`f` then `s`+`f` then `j` types `\fj` instead of `$`, because on NumbSym `s` is `\` and `f` is `]`.
 
-kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
+kanata doesn't have the bug, because its chords belong to physical keycaps whatever layer is on.
 
 **Cause.** The Moonlander matches a combo by what the keycaps type on the active layer, not by which physical keycaps are pressed. On the NumbSym layer the `d` and `f` keycaps type `[` and `]`, so the `d`+`f` combo no longer matches.
 
 **Workaround.** Type each keystroke in this order: first every modifier you need, whether as modifier chords or as the usual modifier keycaps; then no more than one layer chord; then one final keycap. Because nothing but that final keycap ever follows the layer chord, the bug never comes up. For example, `j`+`l` then `d`+`f` then `j` types `$`. This is the order the README teaches in [Holding keys down](README.md#holding-keys-down).
-
-**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes [QMK](#glossary) match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the NumbSym layer, `d` and `f` pressed together would turn NumbSym on again instead of typing `[]`.
 
 ## Room for expansion
 
