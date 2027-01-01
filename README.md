@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without usi
 
 ## Cheat sheet
 
-[![OldFinger keyboard layout showing the base layer, modifiers, and NumbSym, Shifted, MouseFN, Cursor, and Custom layers](cheatsheet.png?v=oldfinger7)](https://jganong.github.io/OldFinger/cheatsheet.html)
+[![OldFinger keyboard layout showing the base layer, modifiers, and NumbSym, Shifted, MouseFN, Cursor, and Custom layers](cheatsheet.png?v=oldfinger8)](https://jganong.github.io/OldFinger/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/OldFinger/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
@@ -76,7 +76,7 @@ Enter takes a chord on purpose: it often confirms something that's hard to undo,
 
 **Solution:** I made the modifier chords, the modifier keycaps and the layer chords sticky. A [**sticky**](DESIGN_DETAILS.md#glossary) key stays on after you let go of it, until you press the next key.
 
-- **Hold** a chord to use it for several keystrokes. Release it when you're done.
+- **Hold** a single chord to use it for several keystrokes in a row, such as several digits. Release it when you're done.
 - If you tap a sticky key by mistake, tap [**Clear Pending**](DESIGN_DETAILS.md#glossary) to cancel it. Clear Pending is the backtick keycap (`` ` ``) above Tab on a US keyboard. It types nothing.
 
 You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then one final keycap.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander).
