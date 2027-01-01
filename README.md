@@ -90,6 +90,7 @@ When each keystroke needs a sequence of chords, the bullet-proof way is to tap t
 | Tap right Shift, let go, then tap `a`. | `A`, the same as with the `j`+`l` chord. |
 | In a web browser on Linux, tap `k`+`l`, then `j`+`l`, then `t`. | Ctrl+Shift+T reopens the tab you just closed. |
 | In a web browser on a Mac, tap `j`+`k`+`l`, then `j`+`l`, then `t`. | Command+Shift+T reopens the tab you just closed. |
+| In a text editor, tap `s`+`f`, then `j`+`i`, then `s`. Then tap `s`+`f`, then `j`+`i`, then `s` again. | Shift+Left twice selects the two characters to the left of the cursor. Each Shift+Left needs the whole sequence. |
 | In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Cursor layer. |
 | In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `j`+`i`, then `s`. | Option+Shift+Left selects the word to the left of the cursor. |
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the NumbSym layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
