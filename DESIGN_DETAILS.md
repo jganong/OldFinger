@@ -2,7 +2,7 @@
 
 My goals for OldFinger are comfort, accuracy, less tension in my hands, less to keep track of in my head, and every keystroke I need within the [easy-reach zone](#glossary). Speed comes second to all of them.
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the differences noted in [Timing](#timing) and [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS, see [INSTALL.md](INSTALL.md). kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger there.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/70Qwy/latest/0) for the ZSA Moonlander, should behave the same, apart from the difference noted in [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander). Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. For macOS, see [INSTALL.md](INSTALL.md). kanata itself runs on Microsoft Windows, and the Moonlander works with almost any computer, but I haven't tested OldFinger there.
 
 ## Glossary
 
@@ -159,18 +159,6 @@ The two engines need different implementations of this spec:
 - **QMK (Moonlander):** a macro that taps **Num Lock twice**. QMK ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer (`has_anykey()` in `quantum/action_util.c`). So `KC_NO` leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
 
 If you build OldFinger on another QMK keyboard, the Num Lock macro should work there too. In the Moonlander's QMK source from Oryx, it is `ST_MACRO_0` in `keymap.c`: `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
-
-## Timing
-
-With kanata, a sticky key lapses if you wait too long. For example, tap `s`+`f`, wait two seconds, then tap `a`: you get a plain `a`. These are the kanata settings:
-
-| Setting | Value |
-|---|---|
-| Sticky modifier timeout | 1000 ms |
-| Sticky layer timeout | 1500 ms |
-| Chord window | 50 ms |
-
-On the Moonlander, sticky keys don't time out: they stay on until the next keystroke, or until you tap Clear Pending.
 
 ## Known bug: chords after a layer chord on the Moonlander
 
