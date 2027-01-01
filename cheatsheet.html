@@ -54,7 +54,7 @@ h2 small b{color:var(--ink)}
 .modkbs{display:grid;gap:10px}.modkbs figure{margin:0}.modkbs figcaption{font-size:16px;margin:0 0 3px}.modkbs figcaption b{font-weight:700}.modkbs figcaption small{color:var(--mute);font-size:14px;margin-left:6px}
 .modkbs svg{display:block;width:100%;height:auto}.modkbs .cf{fill:var(--cap);stroke:var(--edge)}.modkbs .cl{font-size:13px;font-weight:700;fill:var(--mute)}
 .modkbs .on{fill:#8a8d92;stroke:#5f6267}.modkbs .onl{font-size:13px;font-weight:700;fill:#fff;stroke:#8a8d92;stroke-width:4;paint-order:stroke;stroke-linejoin:round}
-.modkbs .ln{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}.modkbs .dt{fill:var(--ink)}
+.modkbs .or{font-size:19px;font-weight:700;fill:var(--ink);text-anchor:middle}.modkbs .ln{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}.modkbs .dt{fill:var(--ink)}
 .chordnote{margin:0 0 12px;font-size:15px}
 .chords th{vertical-align:bottom}
 .chords thead th:last-child{white-space:normal}
@@ -188,9 +188,11 @@ const CH=[
   ['Alt','(Option on macOS)',[['a','s','d'],['k','l',';']]],
   ['Meta','(Super / Win / Cmd)',[['s','d','f'],['j','k','l']]]
 ];
-const KS=40,KP=45,KR=[["asdfghjkl;'",0]],KPOS={};  // modifier chords are all on the home row
-KR.forEach(([ks,o],r)=>[...ks].forEach((k,c)=>KPOS[k]=[(o+c)*KP,r*KP]));
-const KW=Math.max(...Object.values(KPOS).map(p=>p[0]))+KS+2,KH=KS+2;
+// Modifier chords are all on the home row, drawn split like a Moonlander: left half, OR, right half.
+const KS=40,KP=45,KGAP=70,KPOS={};
+[..."asdfg"].forEach((k,c)=>KPOS[k]=[c*KP,0]);
+[..."hjkl;'"].forEach((k,c)=>KPOS[k]=[5*KP-5+KGAP+c*KP,0]);
+const KW=KPOS["'"][0]+KS+2,KH=KS+2,KORX=5*KP-5+KGAP/2;
 const mboard=groups=>{
   const on=new Set(groups.flat());
   let cap='',lab='',ln='';
@@ -203,7 +205,7 @@ const mboard=groups=>{
     const pts=g.map(k=>[KPOS[k][0]+KS/2+4,KPOS[k][1]+KS/2+6]);
     ln+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" class="ln"/>`+pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="6.5" class="dt"/>`).join('');
   }
-  return `<svg viewBox="-1 -1 ${KW} ${KH}" role="img">${cap}${ln}${lab}</svg>`;
+  return `<svg viewBox="-1 -1 ${KW} ${KH}" role="img">${cap}${ln}${lab}<text x="${KORX}" y="${KS/2+7}" class="or">OR</text></svg>`;
 };
 document.getElementById('chords').innerHTML=CH.map(([n,sub,g])=>`<figure><figcaption><b>${esc(n)}</b>${sub?`<small>${esc(sub)}</small>`:''}</figcaption>${mboard(g)}</figure>`).join('');
 }
