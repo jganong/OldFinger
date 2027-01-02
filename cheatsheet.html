@@ -207,7 +207,7 @@ const sboard=(groups,rows,col)=>{
     lab+=`<text x="${x+6}" y="${yy+15}" class="${o?'onl':'cl'}"${o?` style="stroke:${col}"`:''}>${esc(L)}</text>`;
   }
   for(const g of groups){
-    const dy=g.alt?13:6,pts=g.keys.map(k=>[KPOS[k][0]+KS/2+4,KPOS[k][1]-top+KS/2+dy]);
+    const dy=g.alt?15:(groups.some(x=>x.alt)?1:6),pts=g.keys.map(k=>[KPOS[k][0]+KS/2+4,KPOS[k][1]-top+KS/2+dy]);
     ln+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" class="ln"${g.alt?' stroke-dasharray="7 6"':''}/>`
       +pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${g.alt?5.5:6.5}" class="${g.alt?'ho':'dt'}"/>`).join('');
   }
